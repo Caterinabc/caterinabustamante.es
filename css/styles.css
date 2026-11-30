@@ -170,7 +170,7 @@ figure{display:flex;flex-direction:column;gap:var(--s12);min-width:0}
 .btn:focus-visible{outline-offset:2px}
 
 /* Next project band, closes every case */
-.next{background:var(--accent)}
+.next{background:var(--lavender)}
 .next a{display:flex;flex-direction:column;align-items:flex-start;gap:var(--s24);padding-block:var(--s120)}
 .next .go{font-size:16px;display:inline-flex;gap:var(--s8)}
 .next .go span{transition:transform .25s ease}
@@ -181,7 +181,7 @@ figure{display:flex;flex-direction:column;gap:var(--s12);min-width:0}
    A full-width blush band (token) that sits flush against the orange band; smaller than it on purpose:
    body-size copy, shorter padding. To add a case-specific line later, put
    <p class="small case-contact-note">…</p> after .case-contact-lead; no other change is needed. */
-.case-contact{position:relative;overflow:hidden;background:var(--lavender)}
+.case-contact{position:relative;overflow:hidden;background:var(--accent)}
 /* Dot texture: strongest on the right edge, fading out to the left; sits behind the content */
 .case-contact::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(circle,var(--ink) 1.2px,transparent 1.7px);background-size:16px 16px;opacity:.35;-webkit-mask-image:linear-gradient(to left,#000,transparent 55%);mask-image:linear-gradient(to left,#000,transparent 55%)}
 .case-contact .wrap{position:relative}
@@ -394,11 +394,9 @@ a.more-link:hover h3{text-decoration:underline}
   .an-f1{opacity:1}
 }
 
-/* Shared: three-up pairs, lists inside prose, "other cases" row */
+/* Shared: three-up pairs, lists inside prose */
 .pairs--3{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media (max-width:768px){.pairs--3{grid-template-columns:1fr}}
 .prose ul{display:flex;flex-direction:column;gap:var(--s16);padding-left:1.25em}
 .prose li{font-size:16px;line-height:1.6}
 .prose strong{font-weight:600}
-.others{display:flex;flex-wrap:wrap;align-items:baseline;gap:var(--s8) var(--s24);padding-block:var(--s48)}
-.others a{font-size:16px;text-decoration:underline;text-underline-offset:4px}

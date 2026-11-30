@@ -41,21 +41,59 @@
     <h1>Visita LCO</h1>
   </div>
   <div class="intro-cols">
-  <p class="lede">Para el 50.º aniversario de la primera luz del Observatorio Las Campanas, diseñé y desarrollé un recorrido virtual que recrea una noche de observación. El sitio abre áreas que normalmente están cerradas al público. En dos años llegó a 1900 usuarios en 52 países, y uno de cada cuatro completó el recorrido.</p>
+  <p class="lede">Recorrido virtual 360° por el Observatorio Las Campanas para celebrar los 50 años de primera luz. Recrea una noche de observación y abre áreas que normalmente están cerradas al público. El proyecto nació de un concurso del observatorio. Junto con Daniela Bustamante, directora de arte, creamos la propuesta ganadora. Yo hice el diseño, el desarrollo web y la fotografía 360°. En dos años lo usaron 1900 personas de 52 países, y 1 de cada 4 completó el recorrido.</p>
   <dl class="meta">
     <div><dt class="label">Año</dt><dd>2021</dd></div>
     <div><dt class="label">Rol</dt><dd>Líder de diseño y desarrollo web</dd></div>
-    <div><dt class="label">Enfoque</dt><dd>Diseño y desarrollo web, arquitectura de información, fotografía 360°</dd></div>
+    <div><dt class="label">Duración</dt><dd>7 meses</dd></div>
+    <div><dt class="label">Equipo</dt><dd>Daniela Bustamante (dirección de arte, contenido y edición de fotos), Claudia Casasola (paisajes sonoros), Carol Rojas (comunicaciones del observatorio) y yo</dd></div>
+    <div><dt class="label">Plataforma</dt><dd>HTML, CSS y JavaScript</dd></div>
+    <div class="wide"><dt class="label">Enfoque</dt><dd>Diseño y desarrollo web, arquitectura de información, wireframing, diseño de interacción, fotografía 360°, accesibilidad</dd></div>
   </dl>
   </div>
   <figure class="tile cover"><img src="../../assets/img/visita-lco/01-portada.webp" width="1920" height="1441" alt="Visita LCO abierto en dos portátiles, con los telescopios Magallanes de noche."></figure>
 </div>
 
 <section>
-  <h2>El problema</h2>
+  <h2>Contexto</h2>
   <div class="prose">
-    <p>Un observatorio trabaja de noche y la mayoría de sus instalaciones no se pueden visitar. Para el aniversario, el objetivo era que cualquier persona, desde cualquier país, viviera una noche de observación y conociera lo que ocurre en su interior.</p>
-    <p>Ayudé a definir el proyecto, su alcance y sus objetivos. Después asumí todo el diseño y desarrollo, y tomé las fotos y los panoramas 360° del observatorio.</p>
+    <p>En 2021 el Observatorio Las Campanas cumplió 50 años de primera luz, la primera vez que uno de sus telescopios observó el cielo. Para esa fecha el observatorio abrió un concurso, y la propuesta que creamos con Daniela Bustamante resultó ganadora.</p>
+    <p>Definí el alcance y los objetivos junto con el equipo del proyecto. Daniela estuvo a cargo de la dirección de arte, el contenido y la edición de las fotos. Claudia Casasola diseñó los paisajes sonoros. Por parte del observatorio, Carol Rojas, encargada de comunicaciones, facilitó las visitas, nos apoyó con el storytelling y gestionó internamente lo necesario para llevar a cabo el sitio. Yo me encargué de todo el diseño y el desarrollo, y tomé las fotos y los panoramas 360°.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Objetivo</h2>
+  <div class="prose">
+    <p>Que cualquier persona, desde cualquier país, pudiera vivir una noche de observación y conocer lo que ocurre dentro del observatorio.</p>
+    <p>Definimos tres objetivos, cada uno con sus indicadores.</p>
+    <ul>
+      <li><strong>Dar a conocer el observatorio.</strong> Conmemorar los 50 años y difundir la vida en LCO, su trabajo y sus aportes a la ciencia. Se mide en Google Analytics con usuarios, sesiones, tiempo promedio y tasa de salida.</li>
+      <li><strong>Ofrecer una alternativa a la visita presencial.</strong> Mostrar lo que el recorrido presencial no cubre y dar acceso a personas con discapacidad auditiva o visual. Se mide con el tráfico al contenido exclusivo y con un checklist WCAG 2 A y AA.</li>
+      <li><strong>Educar y crear conciencia.</strong> Valorar los cielos de Chile para la astronomía mundial, la preservación de la naturaleza y el trabajo de las mujeres en ciencia. Se mide con una encuesta de salida.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Problema</h2>
+  <div class="prose"><p>Por el contexto sanitario, el observatorio no podía recibir visitas presenciales. Además, la visita presencial no cubría las operaciones nocturnas ni las áreas cerradas al público. El recorrido digital tenía que reemplazar la visita mientras durara la pandemia y complementarla después.</p></div>
+</section>
+
+<section>
+  <h2>Dos audiencias</h2>
+  <div class="prose"><p>El recorrido tenía que funcionar a la vez para niños y para adultos con conocimiento científico. Definimos los dos extremos y diseñamos la experiencia, las interacciones y los contenidos entre ambos.</p></div>
+  <div class="scroll">
+    <table class="cmp">
+      <thead><tr><th scope="col"></th><th scope="col">Niños, niñas y adolescentes</th><th scope="col">Público general y científicos</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Edad</th><td>7 a 17 años</td><td>Mayores de 25 años</td></tr>
+        <tr><th scope="row">Nivel lector y vocabulario</th><td>Básico a normal</td><td>Avanzado</td></tr>
+        <tr><th scope="row">Uso de tecnología</th><td>Nativos digitales</td><td>Nativos y migrantes digitales</td></tr>
+        <tr><th scope="row">Concentración</th><td>Baja</td><td>Alta</td></tr>
+        <tr><th scope="row">Comportamiento</th><td>Evitan leer si pueden, prefieren lo visual y necesitan una recompensa inmediata</td><td>Prefieren interfaces sencillas y dedican más tiempo a aprender</td></tr>
+      </tbody>
+    </table>
   </div>
 </section>
 
@@ -73,7 +111,7 @@
 
 <section>
   <h2>La estructura</h2>
-  <div class="prose"><p>El recorrido sigue el orden de una noche real de observación, así que la navegación se lee como un viaje y no como un menú.</p></div>
+  <div class="prose"><p>El recorrido sigue el orden de una noche de observación real, así que se navega como un viaje y no como un menú. Tiene ocho escenas.</p></div>
   <div class="ia-legend" aria-hidden="true"><span><i class="sc"></i>Escena</span><span><i class="sub"></i>Subescena</span><span><i class="pop"></i>Ventana emergente</span><span><i class="vr"></i>Recorrido VR</span></div>
   <ol class="ia" aria-label="Arquitectura de información del recorrido, en orden">
     <li class="ia-stage"><span class="step-n">1</span><span class="n sc">Inicio</span></li>
@@ -143,14 +181,14 @@
 <section>
   <h2>La experiencia</h2>
   <div class="xp">
-    <div class="prose"><span class="label k">Vistas 360°</span><p>Mis propios panoramas del observatorio, que también se pueden recorrer con un visor VR.</p></div>
+    <div class="prose"><span class="label k">Vistas 360°</span><p>Se exploran arrastrando, también hacia arriba y hacia abajo, o con las flechas del teclado. También se pueden recorrer con un visor de VR.</p></div>
     <figure>
       <div class="pano" id="pano" data-src="../../assets/img/visita-lco/pano.webp" tabindex="0" role="img" aria-label="Panorama 360° interactivo dentro de la cúpula de un telescopio, con el telescopio apuntando al cielo estrellado a través de la abertura. Arrastra en cualquier dirección, o enfócalo y usa las teclas de flecha, para mirar alrededor.">
         <span class="label pano-hint">Arrastra para mirar alrededor</span>
       </div>
       <figcaption>Panorama 360° de la cúpula del telescopio. Arrastra en cualquier dirección para mirar alrededor, incluso hacia arriba y hacia abajo. Con el teclado, usa las teclas de flecha.</figcaption>
     </figure>
-    <div class="prose"><span class="label k">Seguimiento del cursor</span><p>Interacciones que responden al movimiento del cursor y refuerzan la sensación de exploración.</p></div>
+    <div class="prose"><span class="label k">Seguimiento del cursor</span><p>Las capas más lejanas se mueven más lento que las cercanas para dar profundidad.</p></div>
     <figure>
       <div class="px" id="px" role="img" aria-label="Escena nocturna en el observatorio en tres capas: un cielo estrellado con la Vía Láctea, una colina con una cúpula blanca de telescopio y rocas oscuras en primer plano. Las capas se desplazan a distintas velocidades con el cursor.">
         <img class="px-l" data-depth="0.15" src="../../assets/img/visita-lco/px-sky.webp" width="1920" height="1085" alt="">
@@ -160,23 +198,64 @@
       </div>
       <figcaption>Escena del recorrido recreada. Las capas más lejanas se mueven más despacio, lo que da profundidad a la vista.</figcaption>
     </figure>
+    <div class="prose"><span class="label k">Filtro para redes sociales</span><p>Al terminar, el visitante puede usar un filtro de Instagram y Facebook para compartir su paso por el observatorio y difundir el recorrido.</p></div>
   </div>
 </section>
 
 <section>
-  <h2>Resultados</h2>
-  <div class="prose"><p>Medí dos objetivos con Google Analytics: dar acceso a las personas y enseñarles sobre el observatorio, y una interfaz lo bastante intuitiva para fomentar la exploración.</p></div>
+  <h2>Decisiones</h2>
+  <div class="prose">
+    <p><strong>Una noche de observación como estructura.</strong> El recorrido resume una jornada de 12 horas, de las 6 de la tarde a las 6 de la mañana. Los telescopios aparecen en el orden en que se construyeron, desde Swope, que cumplía 50 años, hasta los gemelos Magallanes. Al amanecer, el cierre habla de la contaminación lumínica y del GMT como futuro del observatorio.</p>
+    <p><strong>Henrietta Swope como guía.</strong> El recorrido lo narra la astrónoma gracias a quien existe el observatorio. Su personaje ilustrado proyecta cercanía con el visitante y es una representación positiva de las mujeres en ciencia, uno de los objetivos del proyecto.</p>
+    <p><strong>Cuatro niveles de profundidad.</strong> Escenas, salas de control, información y panoramas 360°. Así un niño puede seguir el recorrido sin entrar en detalle y un adulto puede profundizar en cada telescopio. Los enlaces Leer más abren el sitio institucional de LCO en una pestaña nueva para llevarle tráfico.</p>
+    <p><strong>Textos con límite de palabras.</strong> Cada escena tiene un máximo de entre 25 y 100 palabras, en un lenguaje sin figuras retóricas ni modismos. Responde a la audiencia más joven, que evita leer, y a la accesibilidad.</p>
+    <p><strong>Escenas por capas.</strong> Cada escena se arma con capas superpuestas, como cielo, horizonte, suelo, cúpula y rocas. Cada capa se anima por separado y con distinto grado de enfoque, lo que recrea la profundidad del paisaje. El paisaje predomina sobre los edificios para transmitir la inmensidad del desierto.</p>
+    <p><strong>Paisajes sonoros.</strong> Cada lugar tiene su propia mezcla de capas de sonido. En la sala de control se escuchan los equipos electrónicos y los ventiladores, y en el exterior el viento, los insectos y animales de la zona. El sonido completa lo que las capas visuales hacen con la profundidad. Los diseñó Claudia Casasola.</p>
+    <p><strong>Accesibilidad desde el diseño.</strong> Definimos un checklist basado en WCAG 2 A y AA, a partir de la lista del A11Y Project. Incluye un solo h1 por vista, texto alternativo en las imágenes, sonidos disruptivos sin reproducción automática y controles para pausar.</p>
+    <p><strong>Estética de los años 70.</strong> La referencia visual fueron las ilustraciones de ciencia ficción de los 70, que imaginaban viajes al espacio. La paleta viene de Carnegie Science, la institución a cargo del observatorio.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Resultado</h2>
+  <div class="prose"><p>Se midió con Google Analytics en dos periodos. El primer mes, del 7 de octubre al 7 de noviembre de 2021, y los dos años, del 7 de octubre de 2021 al 3 de septiembre de 2023.</p></div>
   <div class="stats">
     <div class="stat"><span class="label">Alcance</span><b class="title title--s">1900</b><p>usuarios en dos años, empezando con 365 en el primer mes.</p></div>
     <div class="stat"><span class="label">Países</span><b class="title title--s">52</b><p>países alcanzados, frente a 19 en el primer mes.</p></div>
     <div class="stat"><span class="label">Recorrido completo</span><b class="title title--s">1 de cada 4</b><p>visitantes completaron el recorrido entero: 26,1&nbsp;% en dos años y 28,2&nbsp;% en el lanzamiento.</p></div>
     <div class="stat"><span class="label">Permanencia</span><b class="title title--s">2 min 41 s</b><p>de permanencia media por visitante en dos años, para un recorrido autoguiado. Quienes visitaron en el mes de lanzamiento se quedaron 3 min 56 s.</p></div>
-    <div class="stat"><span class="label">Exploración</span><b class="title title--s">3,7</b><p>vistas por visitante de media, con 4,3 en el primer mes. Las personas recorrían varias escenas por visita.</p></div>
+    <div class="stat"><span class="label">Exploración</span><b class="title title--s">3,7</b><p>páginas por visitante de media, con 4,3 en el primer mes. Las personas recorrían varias escenas por visita.</p></div>
     <div class="stat"><span class="label">Contenido exclusivo</span><b class="title title--s">513</b><p>visitantes abrieron contenido disponible solo en el recorrido, con 1904 vistas. En el primer mes, 136 visitantes y 582 vistas.</p></div>
   </div>
   <div class="prose"><p>La tasa de finalización se mantuvo estable mientras el tráfico se multiplicaba por cinco. Quienes llegaron mucho después del lanzamiento también terminaron la experiencia.</p></div>
-  <p class="small">Primer mes: del 7 de octubre al 7 de noviembre de 2021. Dos años: del 7 de octubre de 2021 al 3 de septiembre de 2023.</p>
 </section>
+
+<section>
+  <h2>Aprendizajes</h2>
+  <div class="prose">
+    <ul>
+      <li><strong>La narrativa ordena la navegación.</strong> Usar la noche como estructura reemplazó al menú, porque cada escena lleva a la siguiente por la hora y el lugar.</li>
+      <li><strong>Dos audiencias se diseñan desde sus extremos.</strong> Definir al lector más joven y al más avanzado fijó el límite de palabras, los niveles de profundidad y el tipo de interacción.</li>
+      <li><strong>La accesibilidad se define antes de diseñar.</strong> Incluir el checklist WCAG en el dossier lo convirtió en un indicador del proyecto.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Lo que hoy resuelve la IA</h2>
+  <div class="prose">
+    <p>En 2021 programé todo el sitio a mano. Hoy la IA cambia cuatro partes del desarrollo, y las decisiones de diseño siguen siendo mías.</p>
+    <ul>
+      <li><strong>Estructura del sitio.</strong> Con Claude Code, la base de las ocho escenas y la navegación entre ellas se genera a partir de la arquitectura de información. Mi trabajo pasa a ser revisar el código y corregir lo que no coincide con el diseño.</li>
+      <li><strong>Interacciones.</strong> Las capas de cada escena y el seguimiento del cursor se prueban en minutos. Describo el movimiento de cada capa, la IA escribe una primera versión y ajusto la velocidad y el suavizado en el navegador.</li>
+      <li><strong>Accesibilidad.</strong> El checklist WCAG se revisaba a mano, punto por punto. Con IA el código se audita contra cada regla, como el orden de los encabezados, los atributos de botones y enlaces o los controles de sonido. Los textos alternativos de los panoramas parten de un borrador que reviso.</li>
+      <li><strong>Contenido en dos idiomas.</strong> La IA genera el primer borrador de la versión en inglés, y la revisión se concentra en el tono y los términos científicos.</li>
+    </ul>
+  </div>
+  <p class="small">El sitio no está disponible por ahora: la institución está realizando trabajos de mantenimiento y seguridad en su servidor.</p>
+</section>
+
+<nav class="others" aria-label="Otros casos"><span class="label">Otros casos →</span><a href="../third-party-portal/">Portal de terceros</a><a href="../tecno-fast-rental/">Tecno Fast Rental</a><a href="../image-processor/">Procesador de imágenes</a></nav>
 </main>
 
 <aside class="case-contact" id="contact" aria-label="Contacto">

@@ -41,21 +41,59 @@
     <h1>Visita LCO</h1>
   </div>
   <div class="intro-cols">
-  <p class="lede">For the 50th anniversary of first light at Las Campanas Observatory, I designed and built a virtual tour that recreates a night of observation. The site opens up areas that are normally closed to the public. In two years it reached 1,900 users in 52 countries, and one in four completed the tour.</p>
+  <p class="lede">A 360° virtual tour of Las Campanas Observatory to celebrate 50 years of first light. It recreates a night of observation and opens areas that are normally closed to the public. The project began with a contest opened by the observatory. Together with Daniela Bustamante, art director, we created the winning proposal. I did the design, the web development and the 360° photography. In two years it was used by 1,900 people from 52 countries, and 1 in 4 completed the tour.</p>
   <dl class="meta">
     <div><dt class="label">Year</dt><dd>2021</dd></div>
     <div><dt class="label">Role</dt><dd>Lead web designer and developer</dd></div>
-    <div><dt class="label">Focus</dt><dd>Web design and development, information architecture, 360° photography</dd></div>
+    <div><dt class="label">Duration</dt><dd>7 months</dd></div>
+    <div><dt class="label">Team</dt><dd>Daniela Bustamante (art direction, content and photo editing), Claudia Casasola (soundscapes), Carol Rojas (observatory communications) and me</dd></div>
+    <div><dt class="label">Platform</dt><dd>HTML, CSS and JavaScript</dd></div>
+    <div class="wide"><dt class="label">Focus</dt><dd>Web design and development, information architecture, wireframing, interaction design, 360° photography, accessibility</dd></div>
   </dl>
   </div>
   <figure class="tile cover"><img src="../../../assets/img/visita-lco/01-portada.webp" width="1920" height="1441" alt="Visita LCO open on two laptops, showing the Magellan telescopes at night."></figure>
 </div>
 
 <section>
-  <h2>The problem</h2>
+  <h2>Context</h2>
   <div class="prose">
-    <p>An observatory works at night, and most of its facilities can't be visited. For the anniversary, the goal was for anyone, from any country, to experience a night of observation and learn what happens inside.</p>
-    <p>I helped define the project, its scope and its goals. Then I took on the full design and development, and shot the photos and 360° panoramas of the observatory.</p>
+    <p>In 2021 Las Campanas Observatory turned 50 years of first light, the first time one of its telescopes observed the sky. For that date the observatory opened a contest, and the proposal we created with Daniela Bustamante won.</p>
+    <p>I defined the scope and goals together with the project team. Daniela was in charge of art direction, content and photo editing. Claudia Casasola designed the soundscapes. On the observatory's side, Carol Rojas, head of communications, arranged the visits, supported us with the storytelling and handled internally whatever was needed to build the site. I took care of all the design and development, and took the photos and the 360° panoramas.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Goal</h2>
+  <div class="prose">
+    <p>For anyone, from any country, to experience a night of observation and learn what happens inside the observatory.</p>
+    <p>We defined three goals, each with its indicators.</p>
+    <ul>
+      <li><strong>Make the observatory known.</strong> Commemorate the 50 years and spread word of life at LCO, its work and its contributions to science. Measured in Google Analytics with users, sessions, average time and exit rate.</li>
+      <li><strong>Offer an alternative to the in-person visit.</strong> Show what the in-person tour doesn't cover and give access to people with hearing or visual disabilities. Measured with traffic to exclusive content and a WCAG 2 A and AA checklist.</li>
+      <li><strong>Educate and raise awareness.</strong> Value Chile's skies for world astronomy, nature preservation and the work of women in science. Measured with an exit survey.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Problem</h2>
+  <div class="prose"><p>Because of the health situation, the observatory couldn't receive in-person visits. Also, the in-person visit didn't cover night operations or the areas closed to the public. The digital tour had to replace the visit while the pandemic lasted and complement it afterwards.</p></div>
+</section>
+
+<section>
+  <h2>Two audiences</h2>
+  <div class="prose"><p>The tour had to work at once for children and for adults with scientific knowledge. We defined the two extremes and designed the experience, interactions and content between them.</p></div>
+  <div class="scroll">
+    <table class="cmp">
+      <thead><tr><th scope="col"></th><th scope="col">Children and teenagers</th><th scope="col">General public and scientists</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Age</th><td>7 to 17 years</td><td>Over 25 years</td></tr>
+        <tr><th scope="row">Reading level and vocabulary</th><td>Basic to average</td><td>Advanced</td></tr>
+        <tr><th scope="row">Technology use</th><td>Digital natives</td><td>Digital natives and migrants</td></tr>
+        <tr><th scope="row">Attention</th><td>Low</td><td>High</td></tr>
+        <tr><th scope="row">Behavior</th><td>Avoid reading if they can, prefer visuals and need an immediate reward</td><td>Prefer simple interfaces and spend more time learning</td></tr>
+      </tbody>
+    </table>
   </div>
 </section>
 
@@ -73,7 +111,7 @@
 
 <section>
   <h2>The structure</h2>
-  <div class="prose"><p>The tour follows the order of a real night of observation, so the navigation reads as a journey instead of a menu.</p></div>
+  <div class="prose"><p>The tour follows the order of a real night of observation, so it is navigated like a journey instead of a menu. It has eight scenes.</p></div>
   <div class="ia-legend" aria-hidden="true"><span><i class="sc"></i>Scene</span><span><i class="sub"></i>Sub-scene</span><span><i class="pop"></i>Pop-up</span><span><i class="vr"></i>VR tour</span></div>
   <ol class="ia" aria-label="Information architecture of the tour, in order">
     <li class="ia-stage"><span class="step-n">1</span><span class="n sc">Start</span></li>
@@ -143,14 +181,14 @@
 <section>
   <h2>The experience</h2>
   <div class="xp">
-    <div class="prose"><span class="label k">360° views</span><p>My own panoramas of the observatory, also navigable with a VR headset.</p></div>
+    <div class="prose"><span class="label k">360° views</span><p>Explored by dragging, also up and down, or with the keyboard arrows. They can also be navigated with a VR headset.</p></div>
     <figure>
       <div class="pano" id="pano" data-src="../../../assets/img/visita-lco/pano.webp" tabindex="0" role="img" aria-label="Interactive 360° panorama inside a telescope dome, with the telescope pointing at the starry sky through the open slit. Drag in any direction, or focus it and use the arrow keys, to look around.">
         <span class="label pano-hint">Drag to look around</span>
       </div>
       <figcaption>360° panorama of the telescope dome. Drag in any direction to look around, up and down included. On a keyboard, use the arrow keys.</figcaption>
     </figure>
-    <div class="prose"><span class="label k">Mouse tracking</span><p>Interactions that respond to cursor movement and strengthen the feeling of exploring.</p></div>
+    <div class="prose"><span class="label k">Mouse tracking</span><p>The farthest layers move more slowly than the closest ones to create depth.</p></div>
     <figure>
       <div class="px" id="px" role="img" aria-label="Night scene at the observatory in three layers: a starry sky with the Milky Way, a hill with a white telescope dome, and dark rocks in the foreground. The layers shift at different speeds with the cursor.">
         <img class="px-l" data-depth="0.15" src="../../../assets/img/visita-lco/px-sky.webp" width="1920" height="1085" alt="">
@@ -160,23 +198,64 @@
       </div>
       <figcaption>Recreated tour scene. Layers farther away move slower, which gives the view depth.</figcaption>
     </figure>
+    <div class="prose"><span class="label k">Social media filter</span><p>At the end, visitors can use an Instagram and Facebook filter to share their trip through the observatory and spread the tour.</p></div>
   </div>
 </section>
 
 <section>
-  <h2>Results</h2>
-  <div class="prose"><p>I measured two goals with Google Analytics: giving people access and teaching them about the observatory, and an interface intuitive enough to encourage exploration.</p></div>
+  <h2>Decisions</h2>
+  <div class="prose">
+    <p><strong>A night of observation as structure.</strong> The tour condenses a 12-hour night, from 6 pm to 6 am. The telescopes appear in the order they were built, from Swope, which was turning 50, to the twin Magellan telescopes. At dawn, the closing talks about light pollution and the GMT as the observatory's future.</p>
+    <p><strong>Henrietta Swope as guide.</strong> The tour is narrated by the astronomer thanks to whom the observatory exists. Her illustrated character projects closeness with the visitor and is a positive representation of women in science, one of the project's goals.</p>
+    <p><strong>Four levels of depth.</strong> Scenes, control rooms, information and 360° panoramas. This way a child can follow the tour without going into detail and an adult can go deeper into each telescope. The Read more links open LCO's institutional site in a new tab to bring it traffic.</p>
+    <p><strong>Word-limited texts.</strong> Each scene has a maximum of 25 to 100 words, in language with no rhetorical figures or idioms. It responds to the younger audience, who avoids reading, and to accessibility.</p>
+    <p><strong>Scenes in layers.</strong> Each scene is built from overlapping layers, such as sky, horizon, ground, dome and rocks. Each layer is animated separately and with a different degree of focus, which recreates the depth of the landscape. The landscape dominates over the buildings to convey the immensity of the desert.</p>
+    <p><strong>Soundscapes.</strong> Each place has its own mix of sound layers. In the control room you hear the electronic equipment and the fans, and outside the wind, the insects and animals of the area. Sound completes what the visual layers do with depth. They were designed by Claudia Casasola.</p>
+    <p><strong>Accessibility from the design.</strong> We defined a checklist based on WCAG 2 A and AA, from the A11Y Project's list. It includes a single h1 per view, alternative text on images, disruptive sounds without autoplay and controls to pause.</p>
+    <p><strong>1970s aesthetic.</strong> The visual reference was 1970s science-fiction illustration, which imagined trips to space. The palette comes from Carnegie Science, the institution in charge of the observatory.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Result</h2>
+  <div class="prose"><p>It was measured with Google Analytics over two periods. The first month, from 7 October to 7 November 2021, and the two years, from 7 October 2021 to 3 September 2023.</p></div>
   <div class="stats">
     <div class="stat"><span class="label">Reach</span><b class="title title--s">1,900</b><p>users in two years, starting with 365 in the first month.</p></div>
     <div class="stat"><span class="label">Countries</span><b class="title title--s">52</b><p>countries reached, up from 19 in the first month.</p></div>
     <div class="stat"><span class="label">Completion</span><b class="title title--s">1 in 4</b><p>visitors completed the full tour: 26.1% over two years and 28.2% at launch.</p></div>
     <div class="stat"><span class="label">Engagement</span><b class="title title--s">2 min 41 s</b><p>of average engagement per visitor over two years, for a self-guided tour. Launch-month visitors stayed 3 min 56 s.</p></div>
-    <div class="stat"><span class="label">Exploration</span><b class="title title--s">3.7</b><p>views per visitor on average, with 4.3 in the first month. People moved through several scenes per visit.</p></div>
+    <div class="stat"><span class="label">Exploration</span><b class="title title--s">3.7</b><p>pages per visitor on average, with 4.3 in the first month. People moved through several scenes per visit.</p></div>
     <div class="stat"><span class="label">Exclusive content</span><b class="title title--s">513</b><p>visitors opened content available only on the tour, for 1,904 views. In the first month, 136 visitors and 582 views.</p></div>
   </div>
   <div class="prose"><p>The completion rate held steady while traffic grew five-fold. People who arrived long after launch still finished the experience.</p></div>
-  <p class="small">First month: 7 Oct to 7 Nov 2021. Two years: 7 Oct 2021 to 3 Sep 2023.</p>
 </section>
+
+<section>
+  <h2>Learnings</h2>
+  <div class="prose">
+    <ul>
+      <li><strong>Narrative organizes navigation.</strong> Using the night as structure replaced the menu, because each scene leads to the next by time and place.</li>
+      <li><strong>Two audiences are designed from their extremes.</strong> Defining the youngest and the most advanced reader set the word limit, the levels of depth and the type of interaction.</li>
+      <li><strong>Accessibility is defined before designing.</strong> Including the WCAG checklist in the brief turned it into a project indicator.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>What AI solves today</h2>
+  <div class="prose">
+    <p>In 2021 I coded the whole site by hand. Today AI changes four parts of the development, and the design decisions are still mine.</p>
+    <ul>
+      <li><strong>Site structure.</strong> With Claude Code, the base of the eight scenes and the navigation between them is generated from the information architecture. My work becomes reviewing the code and correcting whatever doesn't match the design.</li>
+      <li><strong>Interactions.</strong> The layers of each scene and the cursor tracking are tested in minutes. I describe each layer's movement, the AI writes a first version and I adjust the speed and smoothing in the browser.</li>
+      <li><strong>Accessibility.</strong> The WCAG checklist used to be reviewed by hand, point by point. With AI the code is audited against each rule, such as heading order, button and link attributes or sound controls. The alt texts for the panoramas start from a draft that I review.</li>
+      <li><strong>Content in two languages.</strong> The AI generates the first draft of the English version, and the review focuses on tone and scientific terms.</li>
+    </ul>
+  </div>
+  <p class="small">The site is currently unavailable: the institution is carrying out maintenance and security work on its server.</p>
+</section>
+
+<nav class="others" aria-label="Other cases"><span class="label">Other cases →</span><a href="../third-party-portal/">Third-party portal</a><a href="../tecno-fast-rental/">Tecno Fast Rental</a><a href="../image-processor/">Image processor</a></nav>
 </main>
 
 <aside class="case-contact" id="contact" aria-label="Contact">

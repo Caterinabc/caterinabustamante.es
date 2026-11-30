@@ -37,23 +37,39 @@
 <main class="wrap t-blush">
 <div class="intro">
   <div class="intro-text">
-    <span class="label">Case study · UX/UI design</span>
+    <span class="label">Case study · UX audit and CRO</span>
     <h1 class="title">Tecno Fast Rental</h1>
   </div>
   <div class="intro-cols">
-  <p class="lede">I redesigned the quote flow for Tecno Fast Rental, a company that rents and sells modular spaces to other businesses. The quote form had stopped receiving requests. I found 17 quote buttons on a single screen leading to different places, and unified them into a single quote cart.</p>
+  <p class="lede">I redesigned the quote flow for Tecno Fast Rental, a company that rents and sells modular spaces to other businesses. The site had 17 buttons linked to the quote, with an inverted hierarchy and spread across three different forms. I unified the flow into a single cart and a single form that serves marketing, which needed volume, and sales, which needed quality. The full redesign wasn't implemented. Two parts did reach the site: removing the side tabs and cross-selling between modules and furniture.</p>
   <dl class="meta">
     <div><dt class="label">Year</dt><dd>2025</dd></div>
-    <div><dt class="label">Role</dt><dd>UX/UI Designer</dd></div>
-    <div class="wide"><dt class="label">Focus</dt><dd>UX audit, information architecture, B2B quote flows, stakeholder management</dd></div>
+    <div><dt class="label">Role</dt><dd>UX/UI Designer at Canal Cero</dd></div>
+    <div><dt class="label">Duration</dt><dd>3 weeks. 2 for design and 1 for presentation, adjustments and handoff</dd></div>
+    <div><dt class="label">Team</dt><dd>Design (me), the client's marketing team and sales team</dd></div>
+    <div><dt class="label">Platform</dt><dd>WordPress with Bricks</dd></div>
+    <div class="wide"><dt class="label">Focus</dt><dd>UX audit, information architecture, UI design, prototyping, CRO, stakeholder management</dd></div>
   </dl>
   </div>
   <figure class="tile" style="--w:110%"><img src="../../../assets/img/tecno-fast-rental/01-portada.webp" width="1317" height="600" alt="Redesigned product page with a single action, Agregar a la cotización (Add to quote), and the Módulo Protegido insurance as an add-on."></figure>
 </div>
 
 <section>
-  <h2>The problem</h2>
-  <div class="prose"><p>Tecno Fast's clients don't buy with one click. They request a quote and a sales executive builds the proposal. That request is the entry point of the whole business. The client reported that quote requests had stopped arriving and asked me to check the form for a bug. The site didn't track where requests were lost, so I went through it the way a customer would.</p></div>
+  <h2>Context</h2>
+  <div class="prose">
+    <p>Tecno Fast's clients don't buy with one click. They request a quote and a sales executive builds the proposal, so every request is the entry point of the business.</p>
+    <p>Quote requests had stopped arriving at the expected volume. The marketing team wasn't reaching its lead goal and had no analytics data to know why. Their response had been to add quote buttons and forms all over the site.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Goal</h2>
+  <div class="prose"><p>Recover the volume of quote requests and improve their quality. The redesign had to be ready to launch in two weeks.</p></div>
+</section>
+
+<section>
+  <h2>Problem</h2>
+  <div class="prose"><p>A single page had 17 buttons linked to the quote. 14 added a product and led to the cart form, and 3 opened other forms directly. The hierarchy was also inverted. The buttons for adding products drew the attention, and the ones that went straight to requesting a quote got less than 1% of the page's attention.</p></div>
   <div class="grid2">
     <figure>
       <div class="fig-head"><h3>Quote buttons</h3><span class="label">6 types · 17 on screen</span></div>
@@ -228,7 +244,7 @@
       <figcaption>The real Espacios para trabajar (workspaces) listing before the redesign.</figcaption>
     </figure>
   </div>
-  <div class="prose"><p>The listing had 17 quote buttons on one screen, in six different types, all for the same action. I followed each one and found they led to three different forms:</p></div>
+  <div class="prose"><p>The 17 buttons led to three different forms:</p></div>
   <div class="dests">
     <ol class="dest-grid" aria-label="Where the quote buttons lead">
       <li class="dest">
@@ -254,91 +270,49 @@
       </li>
     </ol>
   </div>
-  <div class="prose"><p>Each form asked the same question with different fields. The third one sent rental customers off the site, to a product that wasn't theirs.</p></div>
+  <div class="prose"><p>The three forms asked the same question with different fields. The third one led to Tecno Fast Home, another company in the Tecno Fast holding, with its own site, and pulled rental customers toward an offer that wasn't theirs.</p></div>
 </section>
 
 <section>
   <h2>Process</h2>
   <ol class="steps">
-    <li class="turn"><span class="label">The form stops receiving requests</span></li>
+    <li class="turn"><span class="label">Marketing misses its lead goal</span></li>
     <li><span class="step-n">1</span><span>Walk through the site as a customer</span></li>
-    <li><span class="step-n">2</span><span>Predictive heatmaps with Microsoft Clarity</span></li>
+    <li><span class="step-n">2</span><span>Predictive heatmap with Attention Insight</span></li>
     <li><span class="step-n">3</span><span>Questionnaire for the sales team</span></li>
-    <li><span class="step-n">4</span><span>Single cart and form</span></li>
-    <li><span class="step-n">5</span><span>Cross-selling within the flow</span></li>
-    <li><span class="step-n">6</span><span>Validation with development and sales</span></li>
+    <li><span class="step-n">4</span><span>Single cart and single form</span></li>
+    <li><span class="step-n">5</span><span>Cross-selling inside the flow</span></li>
+    <li><span class="step-n">6</span><span>Figma prototype and approval from development and sales</span></li>
+    <li><span class="step-n">7</span><span>Presentation to management and partial implementation</span></li>
   </ol>
 </section>
 
 <section>
   <h2>Diagnosis</h2>
-  <div class="prose"><p>I used two sources to answer two different questions.</p></div>
-  <div class="pairs">
-    <div><span class="label">Walkthrough</span><h3>What happens</h3><p>17 quote buttons on one screen, leading to at least three different forms.</p></div>
-    <div><span class="label">Clarity</span><h3>Where attention goes</h3><p>Microsoft Clarity's predictive heatmaps use AI to estimate where attention would go from an image or a URL. They don't use real visitor data, so they don't measure actual behavior. I used them because the site didn't track the quote journey. They showed how many focal points competed with each other, and that the problem was bigger than it looked.</p></div>
+  <div class="prose"><p>With no analytics available, I built the evidence from three sources.</p></div>
+  <div class="pairs pairs--3">
+    <div><span class="label">Walkthrough</span><h3>What happens</h3><p>17 buttons linked to the quote and three possible destinations.</p></div>
+    <div><span class="label">Attention Insight</span><h3>Where attention goes</h3><p>The Cotiza button in the header gets 0.2% of the attention and the three side tabs get 0.6%. Attention concentrates on the Agregar (Add) buttons.</p></div>
+    <div><span class="label">Questionnaire</span><h3>What sales receives</h3><p>Requests arrived without enough information, and the customer had to be called to complete them. The answers also described two types of customer.</p></div>
   </div>
-  <div class="prose"><p>The problem was structural. Fixing each form separately would have been faster, but it would have left the cause in place, so I proposed unifying the flow. To support the proposal, I built a presentation that showed the 17 quote buttons and the three forms in a single view. Seeing them together, the client immediately recognized a problem she hadn't noticed before.</p></div>
+  <div class="prose"><p>The heatmap, generated with the Attention Insight plugin in Figma, estimates attention with a model trained on eye-tracking data. It doesn't measure real behavior, but it confirmed that the site's main action didn't stand out.</p></div>
 </section>
 
 <section>
-  <h2>Two customers</h2>
-  <div class="prose"><p>A questionnaire for the sales team showed that requests didn't come from a single type of customer.</p></div>
-  <div class="scroll">
-    <table class="cmp">
-      <thead><tr><th scope="col"></th><th scope="col">Knows what they need</th><th scope="col">Needs guidance</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">Example</th><td>Construction and industrial companies</td><td>Companies with a project but no defined product</td></tr>
-        <tr><th scope="row">Arrives with</th><td>Specific products</td><td>A short project description, or nothing</td></tr>
-        <tr><th scope="row">Volume</th><td>A minority of requests</td><td>The majority</td></tr>
-        <tr><th scope="row">Needs</th><td>Catalog and cart</td><td>A sales executive to guide them</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <div class="prose"><p><span class="label k">Decision</span>One form serves both. If the customer added products, the summary appears next to the form. If not, the empty cart tells them they can describe their project in the form, and a button takes them to the listing if they'd rather pick products. Customers who need guidance can send a request without going through the catalog.</p></div>
-  <div class="group">
-  <div class="split">
-  <div class="flow-solo"><svg class="flow" viewBox="30 20 620 626" role="img" aria-label="Quote form with two states: with products it shows the summary next to the form; without products it invites the customer to describe the project or go to the listing. Both end in a request for sales." xmlns="http://www.w3.org/2000/svg"><defs><marker id="ahN" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="currentColor"/></marker></defs>
-<text class="lb" x="40" y="40" fill="currentColor" text-anchor="start">QUOTE FORM · TWO STATES</text>
-<text class="tt" x="40" y="100" fill="currentColor" text-anchor="start">With or without products</text>
-<text class="lb" x="640" y="100" fill="currentColor" text-anchor="end">ONE FORM</text>
-<line x1="40" y1="116.5" x2="640" y2="116.5" stroke="currentColor"/>
-<rect x="238.5" y="156.5" width="203" height="55" fill="#ffffff" stroke="currentColor"/>
-<text class="nd" x="340" y="180" fill="currentColor" text-anchor="middle">Opens the quote</text>
-<text class="nd" x="340" y="198" fill="currentColor" text-anchor="middle">(shows product count)</text>
-<path d="M340,212 L340,248" fill="none" stroke="currentColor" stroke-width="1" marker-end="url(#ahN)"/>
-<polygon points="340,248 428,292 340,336 252,292" fill="#ffffff" stroke="currentColor"/>
-<text class="nd" x="340" y="288" fill="currentColor" text-anchor="middle">Added</text>
-<text class="nd" x="340" y="306" fill="currentColor" text-anchor="middle">products?</text>
-<path d="M252,292 L160,292 L160,372" fill="none" stroke="currentColor" stroke-width="1" marker-end="url(#ahN)"/>
-<path d="M428,292 L520,292 L520,372" fill="none" stroke="currentColor" stroke-width="1" marker-end="url(#ahN)"/>
-<text class="lb" x="168" y="340" fill="currentColor" text-anchor="start" stroke="#ffffff" stroke-width="6" paint-order="stroke">YES</text>
-<text class="lb" x="512" y="340" fill="currentColor" text-anchor="end" stroke="#ffffff" stroke-width="6" paint-order="stroke">NO</text>
-<rect x="58.5" y="372.5" width="203" height="55" fill="#ffffff" stroke="currentColor"/>
-<text class="nd" x="160" y="396" fill="currentColor" text-anchor="middle">Product summary</text>
-<text class="nd" x="160" y="414" fill="currentColor" text-anchor="middle">next to the form</text>
-<rect x="418.5" y="372.5" width="203" height="55" fill="#ffffff" stroke="currentColor"/>
-<text class="nd" x="520" y="396" fill="currentColor" text-anchor="middle">Empty cart: can</text>
-<text class="nd" x="520" y="414" fill="currentColor" text-anchor="middle">describe the project</text>
-<path d="M622,400 L636,400 L636,184 L442,184" fill="none" stroke="currentColor" stroke-width="1" marker-end="url(#ahN)"/>
-<text class="lb" x="628" y="236" fill="currentColor" text-anchor="end" stroke="#ffffff" stroke-width="6" paint-order="stroke">ADD PRODUCTS</text>
-<text class="lb" x="628" y="252" fill="currentColor" text-anchor="end" stroke="#ffffff" stroke-width="6" paint-order="stroke">GOES TO THE LISTING</text>
-<path d="M160,428 L160,468 L340,468" fill="none" stroke="currentColor" stroke-width="1"/>
-<path d="M520,428 L520,468 L340,468" fill="none" stroke="currentColor" stroke-width="1"/>
-<path d="M340,468 L340,500" fill="none" stroke="currentColor" stroke-width="1" marker-end="url(#ahN)"/>
-<rect x="252.5" y="500.5" width="175" height="55" fill="#ffffff" stroke="currentColor"/>
-<text class="nd" x="340" y="533" fill="currentColor" text-anchor="middle">Fills in and sends</text>
-<path d="M340,556 L340,588" fill="none" stroke="currentColor" stroke-width="1" marker-end="url(#ahN)"/>
-<rect x="252.0" y="588" width="176" height="56" fill="currentColor"/>
-<text class="nd" x="340" y="612" fill="#ffffff" text-anchor="middle">Sales receives</text>
-<text class="nd" x="340" y="630" fill="#ffffff" text-anchor="middle">the request</text></svg></div>
-  <figure class="shot"><div class="panel"><img src="../../../assets/img/tecno-fast-rental/03-carro-vacio.webp" width="1441" height="1040" alt="Empty cart with a notice inviting the customer to describe their project and an Agregar productos button that leads to the listing." loading="lazy"></div></figure>
-  </div>
+  <h2>Two types of customer</h2>
+  <div class="prose">
+    <p>Without CRM data, I defined two profiles as hypotheses, based on the sales team questionnaire and my knowledge of the brand.</p>
+    <p><strong>They know what they need.</strong> Construction and industrial companies that arrive with specific products and look for the catalog and cart. They are a minority.</p>
+    <p><strong>They need guidance.</strong> Companies with a project but no defined product, who arrive with a brief description or none at all and need an executive to guide them. They are the majority.</p>
   </div>
 </section>
 
 <section>
-  <h2>One cart</h2>
-  <div class="prose"><p>Every product card and product page has one action: Agregar a la cotización (Add to quote). Everything leads to a single form, with the product summary in view. Products travel with the request, so the sales executive knows what to quote before calling. The quote button in the header shows how many products the customer has added.</p></div>
+  <h2>Solution</h2>
+  <div class="prose">
+    <p>A single cart and a single form. Every card and every product page has one action, Agregar a la cotización (Add to quote), and the header button shows how many products the customer has. Everything ends in the cart form.</p>
+    <p>On the product page I reorganized the information so the key data came first, and the spec sheet, floor plan and 3D tour sit in the same view as the quote action. This way the customer reviews the specifications before requesting a quote, and sales receives requests with fewer doubts to clear up over the phone.</p>
+  </div>
   <div class="flows">
     <svg class="flow" viewBox="30 20 620 750" role="img" aria-label="Quote flow before: the six button types lead to three forms, one of them on another site, with different fields and possible drop-off." xmlns="http://www.w3.org/2000/svg"><defs><marker id="ahA" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="currentColor"/></marker></defs>
 <text class="lb" x="40" y="40" fill="currentColor" text-anchor="start">QUOTE FLOW · B2B CUSTOMER</text>
@@ -424,20 +398,94 @@
 <text class="nd" x="240" y="752" fill="#ffffff" text-anchor="middle">Sales receives the</text>
 <text class="nd" x="240" y="770" fill="#ffffff" text-anchor="middle">request with products</text></svg>
   </div>
-  <div class="prose"><p>On the product page, specs, floor plan and 3D tour sit in the same view as the quote action. In consultative sales, a customer who understands what they're asking for sends a more useful request.</p></div>
   <figure class="shot"><div class="panel"><img src="../../../assets/img/tecno-fast-rental/04-listado-y-ficha.webp" width="1600" height="1121" alt="Redesigned listing and product page. Each product has a single action, and the product page shows specs, floor plan and 3D tour." loading="lazy"></div><figcaption>Redesigned listing and product page. Each product has one action, and the product page shows specs, floor plan and 3D tour.</figcaption></figure>
   <figure class="shot"><div class="panel"><img src="../../../assets/img/tecno-fast-rental/05-formulario-con-carrito.webp" width="1441" height="1040" alt="Quote form with the cart: the products and Módulo Protegido travel with the request." loading="lazy"></div><figcaption>Form with cart: the products and the Módulo Protegido insurance travel with the request.</figcaption></figure>
-  <div class="prose"><p><span class="label k">Cross-selling</span>A module is almost never quoted alone. The Módulo Protegido insurance appears as an add-on on the product page, and furniture packs are offered next to compatible modules. The quote grows in value without adding steps.</p></div>
+</section>
+
+<section>
+  <h2>Decisions</h2>
+  <div class="prose">
+    <p><strong>A single quote flow.</strong> Fixing each form separately would have solved the symptom but left the cause intact. I discarded two forms and unified everything in the cart one.</p>
+    <p><strong>Volume and quality in the same form.</strong> Marketing measured the number of requests and sales needed information to quote without calling back. I kept mandatory only the data sales needed to quote, and the project detail became optional because the products in the cart already provide it.</p>
+    <p><strong>One form for both profiles.</strong> If the customer added products, the summary appears next to the form. If not, the empty cart invites them to describe their project or go back to the listing. Nobody is forced to go through the catalog.</p>
+  </div>
+  <div class="group">
+  <div class="split">
+  <div class="flow-solo"><svg class="flow" viewBox="30 20 620 626" role="img" aria-label="Quote form with two states: with products it shows the summary next to the form; without products it invites the customer to describe the project or go to the listing. Both end in a request for sales." xmlns="http://www.w3.org/2000/svg"><defs><marker id="ahN" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="currentColor"/></marker></defs>
+<text class="lb" x="40" y="40" fill="currentColor" text-anchor="start">QUOTE FORM · TWO STATES</text>
+<text class="tt" x="40" y="100" fill="currentColor" text-anchor="start">With or without products</text>
+<text class="lb" x="640" y="100" fill="currentColor" text-anchor="end">ONE FORM</text>
+<line x1="40" y1="116.5" x2="640" y2="116.5" stroke="currentColor"/>
+<rect x="238.5" y="156.5" width="203" height="55" fill="#ffffff" stroke="currentColor"/>
+<text class="nd" x="340" y="180" fill="currentColor" text-anchor="middle">Opens the quote</text>
+<text class="nd" x="340" y="198" fill="currentColor" text-anchor="middle">(shows product count)</text>
+<path d="M340,212 L340,248" fill="none" stroke="currentColor" stroke-width="1" marker-end="url(#ahN)"/>
+<polygon points="340,248 428,292 340,336 252,292" fill="#ffffff" stroke="currentColor"/>
+<text class="nd" x="340" y="288" fill="currentColor" text-anchor="middle">Added</text>
+<text class="nd" x="340" y="306" fill="currentColor" text-anchor="middle">products?</text>
+<path d="M252,292 L160,292 L160,372" fill="none" stroke="currentColor" stroke-width="1" marker-end="url(#ahN)"/>
+<path d="M428,292 L520,292 L520,372" fill="none" stroke="currentColor" stroke-width="1" marker-end="url(#ahN)"/>
+<text class="lb" x="168" y="340" fill="currentColor" text-anchor="start" stroke="#ffffff" stroke-width="6" paint-order="stroke">YES</text>
+<text class="lb" x="512" y="340" fill="currentColor" text-anchor="end" stroke="#ffffff" stroke-width="6" paint-order="stroke">NO</text>
+<rect x="58.5" y="372.5" width="203" height="55" fill="#ffffff" stroke="currentColor"/>
+<text class="nd" x="160" y="396" fill="currentColor" text-anchor="middle">Product summary</text>
+<text class="nd" x="160" y="414" fill="currentColor" text-anchor="middle">next to the form</text>
+<rect x="418.5" y="372.5" width="203" height="55" fill="#ffffff" stroke="currentColor"/>
+<text class="nd" x="520" y="396" fill="currentColor" text-anchor="middle">Empty cart: can</text>
+<text class="nd" x="520" y="414" fill="currentColor" text-anchor="middle">describe the project</text>
+<path d="M622,400 L636,400 L636,184 L442,184" fill="none" stroke="currentColor" stroke-width="1" marker-end="url(#ahN)"/>
+<text class="lb" x="628" y="236" fill="currentColor" text-anchor="end" stroke="#ffffff" stroke-width="6" paint-order="stroke">ADD PRODUCTS</text>
+<text class="lb" x="628" y="252" fill="currentColor" text-anchor="end" stroke="#ffffff" stroke-width="6" paint-order="stroke">GOES TO THE LISTING</text>
+<path d="M160,428 L160,468 L340,468" fill="none" stroke="currentColor" stroke-width="1"/>
+<path d="M520,428 L520,468 L340,468" fill="none" stroke="currentColor" stroke-width="1"/>
+<path d="M340,468 L340,500" fill="none" stroke="currentColor" stroke-width="1" marker-end="url(#ahN)"/>
+<rect x="252.5" y="500.5" width="175" height="55" fill="#ffffff" stroke="currentColor"/>
+<text class="nd" x="340" y="533" fill="currentColor" text-anchor="middle">Fills in and sends</text>
+<path d="M340,556 L340,588" fill="none" stroke="currentColor" stroke-width="1" marker-end="url(#ahN)"/>
+<rect x="252.0" y="588" width="176" height="56" fill="currentColor"/>
+<text class="nd" x="340" y="612" fill="#ffffff" text-anchor="middle">Sales receives</text>
+<text class="nd" x="340" y="630" fill="#ffffff" text-anchor="middle">the request</text></svg></div>
+  <figure class="shot"><div class="panel"><img src="../../../assets/img/tecno-fast-rental/03-carro-vacio.webp" width="1441" height="1040" alt="Empty cart with a notice inviting the customer to describe their project and an Agregar productos button that leads to the listing." loading="lazy"></div></figure>
+  </div>
+  </div>
+  <div class="prose">
+    <p><strong>Cross-selling inside the flow.</strong> There was an opportunity to increase cross-selling within the same flow. The Módulo Protegido insurance appears on the product page, and modules and furniture packs are offered to each other, without adding steps to the quote.</p>
+  </div>
   <figure class="shot"><div class="panel"><img src="../../../assets/img/tecno-fast-rental/06-packs-mobiliario.webp" width="1441" height="1260" alt="Furniture pack page, available next to compatible modules." loading="lazy"></div><figcaption>A furniture pack page, offered next to compatible modules.</figcaption></figure>
 </section>
 
 <section>
-  <h2>What happened next</h2>
+  <h2>Implementation</h2>
   <div class="prose">
-    <p>Development and sales approved the proposal, but it wasn't implemented, because the final decision rested with someone who wasn't part of the process. Today I would map everyone who makes decisions from the kickoff.</p>
-    <p>If it gets implemented, I would measure requests received per week and the share that arrive with products, and test the form with both buyer types before launch.</p>
+    <p>I presented the proposal with a clickable Figma prototype covering PLP, PDP, the cart in its two states and the form. Development and sales approved it and marketing presented it to management. The final decision rested with a senior leader who hadn't taken part in the process, and the full redesign wasn't implemented.</p>
+    <p>Two parts of the proposal did reach the site. I removed the three side tabs that led to other forms myself, and the cross-selling between modules and furniture was implemented following my design. The form inside the hero of the current site was a later change by the client, made after I left the agency.</p>
   </div>
 </section>
+
+<section>
+  <h2>Success metrics</h2>
+  <div class="prose">
+    <p>To evaluate a full implementation, I proposed two metrics.</p>
+    <ul>
+      <li><strong>Requests per week.</strong> Measures whether the volume marketing was after is recovered.</li>
+      <li><strong>Share of requests with products.</strong> Measures whether sales receives enough information to quote without calling.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Learnings</h2>
+  <div class="prose">
+    <ul>
+      <li><strong>Identify who decides from the start.</strong> The proposal went through every team involved, but not through the person with the final say. Today I would ask in the kickoff who approves the launch and add them to the proposal review.</li>
+      <li><strong>Diagnosis without analytics.</strong> The walkthrough, the predictive heatmap and the questionnaire don't replace analytics, but they were enough to turn a suspicion into a diagnosis.</li>
+      <li><strong>Each team's metrics are design requirements.</strong> I started from marketing's goal and from what sales needed to quote. Those two metrics defined which fields were mandatory and which optional.</li>
+      <li><strong>Next iteration.</strong> I would test the form with both profiles before launch and measure how long sales takes to quote.</li>
+    </ul>
+  </div>
+</section>
+
+<nav class="others" aria-label="Other cases"><span class="label">Other cases →</span><a href="../third-party-portal/">Third-party portal</a><a href="../image-processor/">Image processor</a><a href="../visita-lco/">Visita LCO</a></nav>
 </main>
 
 <aside class="case-contact" id="contact" aria-label="Contact">

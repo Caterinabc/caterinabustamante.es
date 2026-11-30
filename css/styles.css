@@ -393,3 +393,12 @@ a.more-link:hover h3{text-decoration:underline}
   .an-f,.an-bar{animation:none}
   .an-f1{opacity:1}
 }
+
+/* Shared: three-up pairs, lists inside prose, "other cases" row */
+.pairs--3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:768px){.pairs--3{grid-template-columns:1fr}}
+.prose ul{display:flex;flex-direction:column;gap:var(--s16);padding-left:1.25em}
+.prose li{font-size:16px;line-height:1.6}
+.prose strong{font-weight:600}
+.others{display:flex;flex-wrap:wrap;align-items:baseline;gap:var(--s8) var(--s24);padding-block:var(--s48)}
+.others a{font-size:16px;text-decoration:underline;text-underline-offset:4px}

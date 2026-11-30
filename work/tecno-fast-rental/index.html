@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Tecno Fast Rental | Caterina Bustamante</title>
-<meta name="description" content="Rediseñé el flujo de cotización de Tecno Fast Rental, una empresa que alquila y vende espacios modulares a otras empresas.">
+<meta name="description" content="Rediseñé el flujo de cotización de Tecno Fast Rental, una empresa que arrienda y vende espacios modulares a otras empresas.">
 <link rel="canonical" href="https://caterina.work/work/tecno-fast-rental/">
 <link rel="alternate" hreflang="es" href="https://caterina.work/work/tecno-fast-rental/">
 <link rel="alternate" hreflang="en" href="https://caterina.work/en/work/tecno-fast-rental/">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Tecno Fast Rental | Caterina Bustamante">
-<meta property="og:description" content="Rediseñé el flujo de cotización de Tecno Fast Rental, una empresa que alquila y vende espacios modulares a otras empresas.">
+<meta property="og:description" content="Rediseñé el flujo de cotización de Tecno Fast Rental, una empresa que arrienda y vende espacios modulares a otras empresas.">
 <meta property="og:url" content="https://caterina.work/work/tecno-fast-rental/">
 <meta property="og:image" content="https://caterina.work/assets/img/og/og-tecno-fast-rental-es.jpg">
 <meta property="og:image:width" content="1200">
@@ -37,23 +37,39 @@
 <main class="wrap t-blush">
 <div class="intro">
   <div class="intro-text">
-    <span class="label">Caso de estudio · Diseño UX/UI</span>
+    <span class="label">Caso de estudio · UX audit y CRO</span>
     <h1 class="title">Tecno Fast Rental</h1>
   </div>
   <div class="intro-cols">
-  <p class="lede">Rediseñé el flujo de cotización de Tecno Fast Rental, una empresa que alquila y vende espacios modulares a otras empresas. El formulario de cotización había dejado de recibir solicitudes. Encontré 17 botones de cotización en una sola pantalla que llevaban a lugares distintos, y los unifiqué en un único carrito de cotización.</p>
+  <p class="lede">Rediseñé el flujo de cotización de Tecno Fast Rental, una empresa que arrienda y vende espacios modulares a otras empresas. El sitio tenía 17 botones vinculados a la cotización, con la jerarquía invertida y repartidos entre tres formularios distintos. Unifiqué el flujo en un solo carrito y un solo formulario, que responde a la vez a marketing, que necesitaba volumen, y a ventas, que necesitaba calidad. El rediseño completo no se implementó. Dos partes sí llegaron al sitio: la eliminación de las pestañas laterales y el cross-selling entre módulos y mobiliario.</p>
   <dl class="meta">
     <div><dt class="label">Año</dt><dd>2025</dd></div>
-    <div><dt class="label">Rol</dt><dd>UX/UI Designer</dd></div>
-    <div class="wide"><dt class="label">Enfoque</dt><dd>Auditoría UX, arquitectura de información, flujos de cotización B2B, gestión de stakeholders</dd></div>
+    <div><dt class="label">Rol</dt><dd>UX/UI Designer en Canal Cero</dd></div>
+    <div><dt class="label">Duración</dt><dd>3 semanas. 2 de diseño y 1 de presentación, ajustes y handoff</dd></div>
+    <div><dt class="label">Equipo</dt><dd>Diseño (yo), equipo de marketing y equipo comercial del cliente</dd></div>
+    <div><dt class="label">Plataforma</dt><dd>WordPress con Bricks</dd></div>
+    <div class="wide"><dt class="label">Enfoque</dt><dd>Auditoría UX, arquitectura de información, diseño UI, prototipado, CRO, gestión de stakeholders</dd></div>
   </dl>
   </div>
   <figure class="tile" style="--w:110%"><img src="../../assets/img/tecno-fast-rental/01-portada.webp" width="1317" height="600" alt="Página de producto rediseñada con una única acción, Agregar a la cotización, y el seguro Módulo Protegido como complemento."></figure>
 </div>
 
 <section>
-  <h2>El problema</h2>
-  <div class="prose"><p>Los clientes de Tecno Fast no compran con un clic. Piden una cotización y un ejecutivo comercial arma la propuesta. Esa solicitud es la puerta de entrada de todo el negocio. La clienta informó de que habían dejado de llegar solicitudes de cotización y me pidió revisar el formulario en busca de un error. El sitio no registraba dónde se perdían las solicitudes, así que lo recorrí como lo haría un cliente.</p></div>
+  <h2>Contexto</h2>
+  <div class="prose">
+    <p>Los clientes de Tecno Fast no compran con un clic. Piden una cotización y un ejecutivo comercial arma la propuesta, así que cada solicitud es la puerta de entrada del negocio.</p>
+    <p>Las solicitudes de cotización habían dejado de llegar con el volumen esperado. El equipo de marketing no alcanzaba su meta de leads y no tenía datos de analítica para saber por qué. Su respuesta había sido agregar botones y formularios de cotización por todo el sitio.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Objetivo</h2>
+  <div class="prose"><p>Recuperar el volumen de solicitudes de cotización y mejorar su calidad. El rediseño debía estar listo para lanzarse en dos semanas.</p></div>
+</section>
+
+<section>
+  <h2>Problema</h2>
+  <div class="prose"><p>En una sola página había 17 botones vinculados a la cotización. 14 agregaban un producto y llevaban al formulario del carrito, y 3 abrían otros formularios directamente. Además, la jerarquía estaba invertida. Los botones para agregar productos concentraban la atención, y los que llevaban directo a cotizar no llegaban al 1 % de la atención de la página.</p></div>
   <div class="grid2">
     <figure>
       <div class="fig-head"><h3>Botones de cotización</h3><span class="label">6 tipos · 17 en pantalla</span></div>
@@ -228,7 +244,7 @@
       <figcaption>El listado real de Espacios para trabajar antes del rediseño.</figcaption>
     </figure>
   </div>
-  <div class="prose"><p>El listado tenía 17 botones de cotización en una sola pantalla, de seis tipos distintos, todos para la misma acción. Seguí cada uno y descubrí que llevaban a tres formularios diferentes:</p></div>
+  <div class="prose"><p>Los 17 botones llevaban a tres formularios distintos:</p></div>
   <div class="dests">
     <ol class="dest-grid" aria-label="A dónde llevan los botones de cotización">
       <li class="dest">
@@ -254,91 +270,49 @@
       </li>
     </ol>
   </div>
-  <div class="prose"><p>Cada formulario hacía la misma pregunta con campos distintos. El tercero sacaba a los clientes de alquiler del sitio, hacia un producto que no era el suyo.</p></div>
+  <div class="prose"><p>Los tres formularios hacían la misma pregunta con campos distintos. El tercero llevaba a Tecno Fast Home, otra empresa del holding Tecno Fast, con un sitio propio, y sacaba a los clientes de arriendo hacia una oferta que no era la suya.</p></div>
 </section>
 
 <section>
   <h2>Proceso</h2>
   <ol class="steps">
-    <li class="turn"><span class="label">El formulario deja de recibir solicitudes</span></li>
+    <li class="turn"><span class="label">Marketing no alcanza su meta de leads</span></li>
     <li><span class="step-n">1</span><span>Recorrer el sitio como un cliente</span></li>
-    <li><span class="step-n">2</span><span>Mapas de calor predictivos con Microsoft Clarity</span></li>
-    <li><span class="step-n">3</span><span>Cuestionario para el equipo comercial</span></li>
+    <li><span class="step-n">2</span><span>Heatmap predictivo con Attention Insight</span></li>
+    <li><span class="step-n">3</span><span>Cuestionario al equipo comercial</span></li>
     <li><span class="step-n">4</span><span>Carrito y formulario únicos</span></li>
-    <li><span class="step-n">5</span><span>Venta cruzada dentro del flujo</span></li>
-    <li><span class="step-n">6</span><span>Validación con desarrollo y ventas</span></li>
+    <li><span class="step-n">5</span><span>Cross-selling dentro del flujo</span></li>
+    <li><span class="step-n">6</span><span>Prototipo en Figma y aprobación de desarrollo y ventas</span></li>
+    <li><span class="step-n">7</span><span>Presentación a la dirección e implementación parcial</span></li>
   </ol>
 </section>
 
 <section>
   <h2>Diagnóstico</h2>
-  <div class="prose"><p>Usé dos fuentes para responder dos preguntas distintas.</p></div>
-  <div class="pairs">
-    <div><span class="label">Recorrido</span><h3>Qué ocurre</h3><p>17 botones de cotización en una pantalla, que llevaban a al menos tres formularios distintos.</p></div>
-    <div><span class="label">Clarity</span><h3>Adónde va la atención</h3><p>Los mapas de calor predictivos de Microsoft Clarity usan IA para estimar adónde iría la atención a partir de una imagen o una URL. No usan datos reales de visitantes, así que no miden el comportamiento real. Los usé porque el sitio no registraba el recorrido de cotización. Mostraron cuántos puntos focales competían entre sí y que el problema era mayor de lo que parecía.</p></div>
+  <div class="prose"><p>Sin analítica disponible, armé la evidencia con tres fuentes.</p></div>
+  <div class="pairs pairs--3">
+    <div><span class="label">Recorrido</span><h3>Qué ocurre</h3><p>17 botones vinculados a la cotización y tres destinos posibles.</p></div>
+    <div><span class="label">Attention Insight</span><h3>Adónde va la atención</h3><p>El botón Cotiza del encabezado recibe el 0,2 % de la atención y las tres pestañas laterales el 0,6 %. La atención se concentra en los botones Agregar.</p></div>
+    <div><span class="label">Cuestionario</span><h3>Qué recibe ventas</h3><p>Las solicitudes llegaban sin información suficiente y había que llamar al cliente para completarlas. Las respuestas también describían dos tipos de cliente.</p></div>
   </div>
-  <div class="prose"><p>El problema era estructural. Arreglar cada formulario por separado habría sido más rápido, pero habría dejado la causa intacta, así que propuse unificar el flujo. Para respaldar la propuesta, armé una presentación que mostraba los 17 botones de cotización y los tres formularios en una sola vista. Al verlos juntos, la clienta reconoció de inmediato un problema que antes no había notado.</p></div>
+  <div class="prose"><p>El heatmap, generado con el plugin de Attention Insight en Figma, estima la atención con un modelo entrenado con datos de eye tracking. No mide comportamiento real, pero confirmó que la acción principal del sitio no destacaba.</p></div>
 </section>
 
 <section>
   <h2>Dos tipos de cliente</h2>
-  <div class="prose"><p>Un cuestionario para el equipo comercial mostró que las solicitudes no venían de un único tipo de cliente.</p></div>
-  <div class="scroll">
-    <table class="cmp">
-      <thead><tr><th scope="col"></th><th scope="col">Sabe lo que necesita</th><th scope="col">Necesita orientación</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">Ejemplo</th><td>Empresas de construcción e industriales</td><td>Empresas con un proyecto pero sin producto definido</td></tr>
-        <tr><th scope="row">Llega con</th><td>Productos concretos</td><td>Una breve descripción del proyecto, o nada</td></tr>
-        <tr><th scope="row">Volumen</th><td>Una minoría de las solicitudes</td><td>La mayoría</td></tr>
-        <tr><th scope="row">Necesidades</th><td>Catálogo y carrito</td><td>Un ejecutivo comercial que los guíe</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <div class="prose"><p><span class="label k">Decisión</span>Un solo formulario atiende a ambos. Si el cliente agregó productos, el resumen aparece junto al formulario. Si no, el carrito vacío le indica que puede describir su proyecto en el formulario, y un botón lo lleva al listado si prefiere elegir productos. Los clientes que necesitan orientación pueden enviar una solicitud sin pasar por el catálogo.</p></div>
-  <div class="group">
-  <div class="split">
-  <div class="flow-solo"><svg class="flow" viewBox="30 20 620 626" role="img" aria-label="Formulario de cotización con dos estados: con productos muestra el resumen junto al formulario; sin productos invita al cliente a describir el proyecto o a ir al listado. Ambos terminan en una solicitud para ventas." xmlns="http://www.w3.org/2000/svg"><defs><marker id="ahN" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="currentColor"/></marker></defs>
-<text class="lb" x="40" y="40" fill="currentColor" text-anchor="start">FORMULARIO DE COTIZACIÓN · DOS ESTADOS</text>
-<text class="tt" x="40" y="100" fill="currentColor" text-anchor="start">Con o sin productos</text>
-<text class="lb" x="640" y="100" fill="currentColor" text-anchor="end">UN FORMULARIO</text>
-<line x1="40" y1="116.5" x2="640" y2="116.5" stroke="currentColor"/>
-<rect x="238.5" y="156.5" width="203" height="55" fill="#ffffff" stroke="currentColor"/>
-<text class="nd" x="340" y="180" fill="currentColor" text-anchor="middle">Abre la cotización</text>
-<text class="nd" x="340" y="198" fill="currentColor" text-anchor="middle">(muestra nº de productos)</text>
-<path d="M340,212 L340,248" fill="none" stroke="currentColor" stroke-width="1" marker-end="url(#ahN)"/>
-<polygon points="340,248 428,292 340,336 252,292" fill="#ffffff" stroke="currentColor"/>
-<text class="nd" x="340" y="288" fill="currentColor" text-anchor="middle">¿Agregó</text>
-<text class="nd" x="340" y="306" fill="currentColor" text-anchor="middle">productos?</text>
-<path d="M252,292 L160,292 L160,372" fill="none" stroke="currentColor" stroke-width="1" marker-end="url(#ahN)"/>
-<path d="M428,292 L520,292 L520,372" fill="none" stroke="currentColor" stroke-width="1" marker-end="url(#ahN)"/>
-<text class="lb" x="168" y="340" fill="currentColor" text-anchor="start" stroke="#ffffff" stroke-width="6" paint-order="stroke">SÍ</text>
-<text class="lb" x="512" y="340" fill="currentColor" text-anchor="end" stroke="#ffffff" stroke-width="6" paint-order="stroke">NO</text>
-<rect x="58.5" y="372.5" width="203" height="55" fill="#ffffff" stroke="currentColor"/>
-<text class="nd" x="160" y="396" fill="currentColor" text-anchor="middle">Resumen de productos</text>
-<text class="nd" x="160" y="414" fill="currentColor" text-anchor="middle">junto al formulario</text>
-<rect x="418.5" y="372.5" width="203" height="55" fill="#ffffff" stroke="currentColor"/>
-<text class="nd" x="520" y="396" fill="currentColor" text-anchor="middle">Carrito vacío: puede</text>
-<text class="nd" x="520" y="414" fill="currentColor" text-anchor="middle">describir el proyecto</text>
-<path d="M622,400 L636,400 L636,184 L442,184" fill="none" stroke="currentColor" stroke-width="1" marker-end="url(#ahN)"/>
-<text class="lb" x="628" y="236" fill="currentColor" text-anchor="end" stroke="#ffffff" stroke-width="6" paint-order="stroke">AGREGAR PRODUCTOS</text>
-<text class="lb" x="628" y="252" fill="currentColor" text-anchor="end" stroke="#ffffff" stroke-width="6" paint-order="stroke">VA AL LISTADO</text>
-<path d="M160,428 L160,468 L340,468" fill="none" stroke="currentColor" stroke-width="1"/>
-<path d="M520,428 L520,468 L340,468" fill="none" stroke="currentColor" stroke-width="1"/>
-<path d="M340,468 L340,500" fill="none" stroke="currentColor" stroke-width="1" marker-end="url(#ahN)"/>
-<rect x="252.5" y="500.5" width="175" height="55" fill="#ffffff" stroke="currentColor"/>
-<text class="nd" x="340" y="533" fill="currentColor" text-anchor="middle">Completa y envía</text>
-<path d="M340,556 L340,588" fill="none" stroke="currentColor" stroke-width="1" marker-end="url(#ahN)"/>
-<rect x="252.0" y="588" width="176" height="56" fill="currentColor"/>
-<text class="nd" x="340" y="612" fill="#ffffff" text-anchor="middle">Ventas recibe</text>
-<text class="nd" x="340" y="630" fill="#ffffff" text-anchor="middle">la solicitud</text></svg></div>
-  <figure class="shot"><div class="panel"><img src="../../assets/img/tecno-fast-rental/03-carro-vacio.webp" width="1441" height="1040" alt="Carrito vacío con un aviso que invita al cliente a describir su proyecto y un botón Agregar productos que lleva al listado." loading="lazy"></div></figure>
-  </div>
+  <div class="prose">
+    <p>Sin datos del CRM, definí dos perfiles como hipótesis a partir del cuestionario al equipo comercial y de mi conocimiento de la marca.</p>
+    <p><strong>Saben lo que necesitan.</strong> Constructoras e industriales que llegan con productos concretos y buscan catálogo y carrito. Son una minoría.</p>
+    <p><strong>Necesitan orientación.</strong> Empresas con un proyecto pero sin producto definido, que llegan con una descripción breve o sin información y necesitan que un ejecutivo las guíe. Son la mayoría.</p>
   </div>
 </section>
 
 <section>
-  <h2>Un solo carrito</h2>
-  <div class="prose"><p>Cada tarjeta y cada página de producto tiene una sola acción: Agregar a la cotización. Todo lleva a un único formulario, con el resumen de productos a la vista. Los productos van incluidos en la solicitud, así que el ejecutivo comercial sabe qué cotizar antes de llamar. El botón de cotización del encabezado muestra cuántos productos ha agregado el cliente.</p></div>
+  <h2>Solución</h2>
+  <div class="prose">
+    <p>Un solo carrito y un solo formulario. Cada tarjeta y cada página de producto tiene una única acción, Agregar a la cotización, y el botón del encabezado muestra cuántos productos lleva el cliente. Todo termina en el formulario del carrito.</p>
+    <p>En la página de producto reorganicé la información para que los datos clave se vieran primero, y la ficha técnica, el plano y el recorrido 3D quedaron en la misma vista que la acción de cotizar. Así el cliente revisa las especificaciones antes de pedir la cotización, y ventas recibe solicitudes con menos dudas que aclarar por teléfono.</p>
+  </div>
   <div class="flows">
     <svg class="flow" viewBox="30 20 620 750" role="img" aria-label="Flujo de cotización antes: los seis tipos de botón llevan a tres formularios, uno de ellos en otro sitio, con campos distintos y posible abandono." xmlns="http://www.w3.org/2000/svg"><defs><marker id="ahA" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="currentColor"/></marker></defs>
 <text class="lb" x="40" y="40" fill="currentColor" text-anchor="start">FLUJO DE COTIZACIÓN · CLIENTE B2B</text>
@@ -424,20 +398,94 @@
 <text class="nd" x="240" y="752" fill="#ffffff" text-anchor="middle">Ventas recibe la</text>
 <text class="nd" x="240" y="770" fill="#ffffff" text-anchor="middle">solicitud con productos</text></svg>
   </div>
-  <div class="prose"><p>En la página de producto, la ficha técnica, el plano y el recorrido 3D están en la misma vista que la acción de cotizar. En la venta consultiva, un cliente que entiende lo que pide envía una solicitud más útil.</p></div>
   <figure class="shot"><div class="panel"><img src="../../assets/img/tecno-fast-rental/04-listado-y-ficha.webp" width="1600" height="1121" alt="Listado y página de producto rediseñados. Cada producto tiene una sola acción, y la página de producto muestra la ficha técnica, el plano y el recorrido 3D." loading="lazy"></div><figcaption>Listado y página de producto rediseñados. Cada producto tiene una sola acción, y la página de producto muestra la ficha técnica, el plano y el recorrido 3D.</figcaption></figure>
   <figure class="shot"><div class="panel"><img src="../../assets/img/tecno-fast-rental/05-formulario-con-carrito.webp" width="1441" height="1040" alt="Formulario de cotización con el carrito: los productos y el Módulo Protegido van incluidos en la solicitud." loading="lazy"></div><figcaption>Formulario con carrito: los productos y el seguro Módulo Protegido van incluidos en la solicitud.</figcaption></figure>
-  <div class="prose"><p><span class="label k">Venta cruzada</span>Un módulo casi nunca se cotiza solo. El seguro Módulo Protegido aparece como complemento en la página de producto, y los packs de mobiliario se ofrecen junto a los módulos compatibles. La cotización gana valor sin agregar pasos.</p></div>
+</section>
+
+<section>
+  <h2>Decisiones</h2>
+  <div class="prose">
+    <p><strong>Un solo flujo de cotización.</strong> Arreglar cada formulario por separado habría resuelto el síntoma, pero dejaba intacta la causa. Descarté dos formularios y unifiqué todo en el del carrito.</p>
+    <p><strong>Volumen y calidad en el mismo formulario.</strong> Marketing medía cantidad de solicitudes y ventas necesitaba información para cotizar sin llamar de vuelta. Mantuve obligatorios solo los datos que ventas necesitaba para cotizar, y el detalle del proyecto quedó opcional porque los productos del carrito ya lo aportan.</p>
+    <p><strong>Un formulario para ambos perfiles.</strong> Si el cliente agregó productos, el resumen aparece junto al formulario. Si no, el carrito vacío lo invita a describir su proyecto o a volver al listado. Nadie queda obligado a pasar por el catálogo.</p>
+  </div>
+  <div class="group">
+  <div class="split">
+  <div class="flow-solo"><svg class="flow" viewBox="30 20 620 626" role="img" aria-label="Formulario de cotización con dos estados: con productos muestra el resumen junto al formulario; sin productos invita al cliente a describir el proyecto o a ir al listado. Ambos terminan en una solicitud para ventas." xmlns="http://www.w3.org/2000/svg"><defs><marker id="ahN" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="currentColor"/></marker></defs>
+<text class="lb" x="40" y="40" fill="currentColor" text-anchor="start">FORMULARIO DE COTIZACIÓN · DOS ESTADOS</text>
+<text class="tt" x="40" y="100" fill="currentColor" text-anchor="start">Con o sin productos</text>
+<text class="lb" x="640" y="100" fill="currentColor" text-anchor="end">UN FORMULARIO</text>
+<line x1="40" y1="116.5" x2="640" y2="116.5" stroke="currentColor"/>
+<rect x="238.5" y="156.5" width="203" height="55" fill="#ffffff" stroke="currentColor"/>
+<text class="nd" x="340" y="180" fill="currentColor" text-anchor="middle">Abre la cotización</text>
+<text class="nd" x="340" y="198" fill="currentColor" text-anchor="middle">(muestra nº de productos)</text>
+<path d="M340,212 L340,248" fill="none" stroke="currentColor" stroke-width="1" marker-end="url(#ahN)"/>
+<polygon points="340,248 428,292 340,336 252,292" fill="#ffffff" stroke="currentColor"/>
+<text class="nd" x="340" y="288" fill="currentColor" text-anchor="middle">¿Agregó</text>
+<text class="nd" x="340" y="306" fill="currentColor" text-anchor="middle">productos?</text>
+<path d="M252,292 L160,292 L160,372" fill="none" stroke="currentColor" stroke-width="1" marker-end="url(#ahN)"/>
+<path d="M428,292 L520,292 L520,372" fill="none" stroke="currentColor" stroke-width="1" marker-end="url(#ahN)"/>
+<text class="lb" x="168" y="340" fill="currentColor" text-anchor="start" stroke="#ffffff" stroke-width="6" paint-order="stroke">SÍ</text>
+<text class="lb" x="512" y="340" fill="currentColor" text-anchor="end" stroke="#ffffff" stroke-width="6" paint-order="stroke">NO</text>
+<rect x="58.5" y="372.5" width="203" height="55" fill="#ffffff" stroke="currentColor"/>
+<text class="nd" x="160" y="396" fill="currentColor" text-anchor="middle">Resumen de productos</text>
+<text class="nd" x="160" y="414" fill="currentColor" text-anchor="middle">junto al formulario</text>
+<rect x="418.5" y="372.5" width="203" height="55" fill="#ffffff" stroke="currentColor"/>
+<text class="nd" x="520" y="396" fill="currentColor" text-anchor="middle">Carrito vacío: puede</text>
+<text class="nd" x="520" y="414" fill="currentColor" text-anchor="middle">describir el proyecto</text>
+<path d="M622,400 L636,400 L636,184 L442,184" fill="none" stroke="currentColor" stroke-width="1" marker-end="url(#ahN)"/>
+<text class="lb" x="628" y="236" fill="currentColor" text-anchor="end" stroke="#ffffff" stroke-width="6" paint-order="stroke">AGREGAR PRODUCTOS</text>
+<text class="lb" x="628" y="252" fill="currentColor" text-anchor="end" stroke="#ffffff" stroke-width="6" paint-order="stroke">VA AL LISTADO</text>
+<path d="M160,428 L160,468 L340,468" fill="none" stroke="currentColor" stroke-width="1"/>
+<path d="M520,428 L520,468 L340,468" fill="none" stroke="currentColor" stroke-width="1"/>
+<path d="M340,468 L340,500" fill="none" stroke="currentColor" stroke-width="1" marker-end="url(#ahN)"/>
+<rect x="252.5" y="500.5" width="175" height="55" fill="#ffffff" stroke="currentColor"/>
+<text class="nd" x="340" y="533" fill="currentColor" text-anchor="middle">Completa y envía</text>
+<path d="M340,556 L340,588" fill="none" stroke="currentColor" stroke-width="1" marker-end="url(#ahN)"/>
+<rect x="252.0" y="588" width="176" height="56" fill="currentColor"/>
+<text class="nd" x="340" y="612" fill="#ffffff" text-anchor="middle">Ventas recibe</text>
+<text class="nd" x="340" y="630" fill="#ffffff" text-anchor="middle">la solicitud</text></svg></div>
+  <figure class="shot"><div class="panel"><img src="../../assets/img/tecno-fast-rental/03-carro-vacio.webp" width="1441" height="1040" alt="Carrito vacío con un aviso que invita al cliente a describir su proyecto y un botón Agregar productos que lleva al listado." loading="lazy"></div></figure>
+  </div>
+  </div>
+  <div class="prose">
+    <p><strong>Cross-selling dentro del flujo.</strong> Había una oportunidad de aumentar el cross-selling dentro del mismo flujo. El seguro Módulo Protegido aparece en la página de producto, y los módulos y los packs de mobiliario se ofrecen entre sí, sin sumar pasos a la cotización.</p>
+  </div>
   <figure class="shot"><div class="panel"><img src="../../assets/img/tecno-fast-rental/06-packs-mobiliario.webp" width="1441" height="1260" alt="Página de un pack de mobiliario, disponible junto a los módulos compatibles." loading="lazy"></div><figcaption>Una página de pack de mobiliario, ofrecida junto a los módulos compatibles.</figcaption></figure>
 </section>
 
 <section>
-  <h2>Qué pasó después</h2>
+  <h2>Implementación</h2>
   <div class="prose">
-    <p>Desarrollo y ventas aprobaron la propuesta, pero no se implementó, porque la decisión final recaía en alguien que no formó parte del proceso. Hoy identificaría desde el inicio a todas las personas que toman decisiones.</p>
-    <p>Si se implementa, mediría las solicitudes recibidas por semana y la proporción que llega con productos, y probaría el formulario con ambos perfiles de comprador antes del lanzamiento.</p>
+    <p>Presenté la propuesta con un prototipo navegable en Figma, que cubría PLP, PDP, el carrito en sus dos estados y el formulario. Desarrollo y ventas la aprobaron y marketing la presentó a la dirección. La decisión final quedó en manos de una persona de la alta dirección que no había participado en el proceso, y el rediseño completo no se implementó.</p>
+    <p>Dos partes de la propuesta sí llegaron al sitio. Eliminé yo misma las tres pestañas laterales que llevaban a otros formularios y el cross-selling entre módulos y mobiliario se implementó según mi diseño. El formulario dentro del hero del sitio actual fue un cambio posterior del cliente, hecho después de mi salida de la agencia.</p>
   </div>
 </section>
+
+<section>
+  <h2>Métricas de éxito</h2>
+  <div class="prose">
+    <p>Para evaluar una implementación completa, propuse dos métricas.</p>
+    <ul>
+      <li><strong>Solicitudes por semana.</strong> Mide si se recupera el volumen que buscaba marketing.</li>
+      <li><strong>Proporción de solicitudes con productos.</strong> Mide si ventas recibe información suficiente para cotizar sin llamar.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Aprendizajes</h2>
+  <div class="prose">
+    <ul>
+      <li><strong>Identificar a quien decide desde el inicio.</strong> La propuesta pasó por todos los equipos involucrados, pero no por quien tenía la última palabra. Hoy preguntaría en el kickoff quién aprueba el lanzamiento y lo sumaría a la revisión de la propuesta.</li>
+      <li><strong>Diagnóstico sin analítica.</strong> El recorrido, el heatmap predictivo y el cuestionario no reemplazan la analítica, pero bastaron para convertir una sospecha en un diagnóstico.</li>
+      <li><strong>Las métricas de cada equipo son requisitos de diseño.</strong> Partí por la meta de marketing y por lo que ventas necesitaba para cotizar. Esas dos métricas definieron qué campos eran obligatorios y cuáles opcionales.</li>
+      <li><strong>Siguiente iteración.</strong> Probaría el formulario con ambos perfiles antes del lanzamiento y mediría cuánto tarda ventas en cotizar.</li>
+    </ul>
+  </div>
+</section>
+
+<nav class="others" aria-label="Otros casos"><span class="label">Otros casos →</span><a href="../third-party-portal/">Portal de terceros</a><a href="../image-processor/">Procesador de imágenes</a><a href="../visita-lco/">Visita LCO</a></nav>
 </main>
 
 <aside class="case-contact" id="contact" aria-label="Contacto">

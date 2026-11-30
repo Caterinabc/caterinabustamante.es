@@ -41,19 +41,21 @@
     <h1 class="title">Third-party portal</h1>
   </div>
   <div class="intro-cols">
-  <p class="lede">A portal where our clients' external counterparties could work on contracts inside the platform instead of over email. The squad designed the portal together. After launch, adoption was low. The diagnosis pointed to the password as the main barrier, so I proposed removing it and, within the squad, designed the new sign-in flow on my own.</p>
+  <p class="lede">Within a project of more than 6 months, we designed a third-party portal for a CLM together with the squad. It lets our clients' counterparties review, negotiate and sign contracts inside the platform. After launch, the data showed that adoption stalled at sign-up. I proposed removing the password and designed the new access with SSO and magic link.</p>
   <dl class="meta">
     <div><dt class="label">Year</dt><dd>2022</dd></div>
     <div><dt class="label">Role</dt><dd>Product Designer</dd></div>
-    <div><dt class="label">Focus</dt><dd>Product design, user flows, usability testing</dd></div>
+    <div><dt class="label">Duration</dt><dd>Portal, more than 6 months. Access redesign, 1 week</dd></div>
+    <div><dt class="label">Team</dt><dd>Design, back-end and front-end development, QA and product</dd></div>
+    <div class="wide"><dt class="label">Focus</dt><dd>Product design, product discovery, user interviews, user flows, authentication UX, usability testing</dd></div>
   </dl>
   </div>
   <figure class="tile"><img src="../../../assets/img/third-party-portal/signin-en.webp" width="1120" height="840" alt="Passwordless sign-in screen: the contract name, buttons to continue with Google or Outlook, and the option to get a sign-in link by email."></figure>
 </div>
 
 <section>
-  <h2>The problem</h2>
-  <div class="prose"><p>Companies managed their contracts inside the platform, except for one part: negotiating and signing with their own counterparty, a client or a supplier. That still happened over email, with no history or traceability. User interviews confirmed the pattern.</p></div>
+  <h2>Context</h2>
+  <div class="prose"><p>Our clients managed their contracts in the CLM, except for the negotiation and signing stage with their counterparties, which still happened by email, with no history or traceability.</p></div>
   <div class="eco" role="img" aria-label="Before, the counterparty stayed outside the platform and communicated by email. After, the counterparty enters the third-party portal inside the platform.">
     <div class="eco-row">
       <span class="label">Before</span>
@@ -81,19 +83,27 @@
 </section>
 
 <section>
-  <h2>Two users</h2>
-  <div class="prose"><p>The portal had a different user from the main product. An occasional user didn't need the CLM's tools, which were built for daily use.</p></div>
+  <h2>Goal</h2>
+  <div class="prose"><p>Bring those flows into the platform with a counterparty portal. The goal had two sides. For our clients, to centralize the signing process and make it traceable. For the business, for each counterparty to get to know the product from the inside as a possible future customer.</p></div>
+</section>
+
+<section>
+  <h2>Portal scope</h2>
+  <div class="prose">
+    <p>The CLM was an extensive platform, built for daily use. The squad's job was to define which features were essential for a counterparty and build a scoped-down version of the product with them.</p>
+    <p>We defined it with product discovery, user interviews and usability testing, and worked in Scrum with Jira. The discovery showed that client and counterparty were very different users.</p>
+  </div>
   <div class="scroll">
     <table class="cmp">
-      <thead><tr><th scope="col"></th><th scope="col">Internal user</th><th scope="col">External user</th></tr></thead>
+      <thead><tr><th scope="col"></th><th scope="col">Client</th><th scope="col">Counterparty</th></tr></thead>
       <tbody>
-        <tr><th scope="row">Frequency</th><td>Daily</td><td>Occasional</td></tr>
-        <tr><th scope="row">Goal</th><td>Manage the full contract lifecycle</td><td>Review one specific document</td></tr>
-        <tr><th scope="row">Needs</th><td>The full CLM</td><td>Only what that document requires</td></tr>
+        <tr><th scope="row">Product</th><td>CLM</td><td>Counterparty portal</td></tr>
+        <tr><th scope="row">Frequency of use</th><td>Daily</td><td>Occasional, when they receive a document</td></tr>
+        <tr><th scope="row">Goal</th><td>Manage the full contract lifecycle</td><td>Review, negotiate and sign a document</td></tr>
+        <tr><th scope="row">Profile</th><td>Legal and operations teams</td><td>Any supplier or customer who needs a signature</td></tr>
       </tbody>
     </table>
   </div>
-  <div class="prose"><p><span class="label k">Decision</span>In the squad we started from the CLM flows and cut them down to what the external user needed. Sign-up and sign-in, however, copied the CLM's. At the time, changing them didn't seem necessary. That is the access flow I later redesigned.</p></div>
   <figure class="shot">
     <div class="panel"><img src="../../../assets/img/third-party-portal/list-en.webp" width="1120" height="840" alt="List of pending documents with the single contract view on top of it." loading="lazy"></div>
     <figcaption>Interface recreated for illustration.</figcaption>
@@ -104,32 +114,33 @@
   <h2>Process</h2>
   <ol class="steps">
     <li><span class="step-n">1</span><span>User interviews</span></li>
-    <li><span class="step-n">2</span><span>Scope definition</span></li>
+    <li><span class="step-n">2</span><span>Product discovery and scoping</span></li>
     <li><span class="step-n">3</span><span>Wireframes and prototype</span></li>
     <li><span class="step-n">4</span><span>Usability testing</span></li>
     <li><span class="step-n">5</span><span>Launch</span></li>
-    <li class="turn"><span class="label">Low adoption after launch</span></li>
+    <li class="turn"><span class="label">Adoption stalls at sign-up</span></li>
     <li><span class="step-n">6</span><span>Diagnosis with Mixpanel and Hotjar</span></li>
-    <li><span class="step-n">7</span><span>Sign-in redesign: SSO and magic link</span></li>
+    <li><span class="step-n">7</span><span>Access redesign: SSO and magic link</span></li>
   </ol>
 </section>
 
 <section>
-  <h2>Diagnosis</h2>
-  <div class="prose"><p>Few external users signed in to the portal, and fewer came back. The team presented the Mixpanel data in a meeting, and it showed where people dropped off. I reviewed Hotjar to understand why.</p></div>
-  <div class="pairs">
-    <div><span class="label">Mixpanel</span><h3>Where</h3><p>Drop-off was concentrated at sign-up and sign-in.</p></div>
-    <div><span class="label">Hotjar</span><h3>Why</h3><p>Users requested a password reset or abandoned the process.</p></div>
-  </div>
-  <div class="prose"><p>For an occasional user, the password was the main barrier to entry.</p></div>
+  <h2>Problem</h2>
+  <div class="prose"><p>Sign-up and sign-in were inherited from the CLM. After launch, few counterparties entered the portal and even fewer came back.</p></div>
 </section>
 
 <section>
-  <h2>No password</h2>
-  <div class="prose">
-    <p>With that data, I proposed removing the password. Users sign in with a magic link, a tokenized link sent to their email, or with SSO, using their Google or Outlook account.</p>
-    <p>There are two methods because SSO isn't available for every email provider. The magic link covers those cases.</p>
+  <h2>Diagnosis</h2>
+  <div class="pairs">
+    <div><span class="label">Mixpanel</span><h3>Where</h3><p>Drop-off concentrated at sign-up</p></div>
+    <div><span class="label">Hotjar · about 10 recordings</span><h3>Why</h3><p>Users asked to reset their password or abandoned the process</p></div>
   </div>
+  <div class="prose"><p>For a user who comes in occasionally, the password was the main barrier to entry.</p></div>
+</section>
+
+<section>
+  <h2>Solution</h2>
+  <div class="prose"><p>I proposed removing the password. Counterparties sign in with SSO, using their Google or Outlook account, or with a magic link, an access link sent to their email.</p></div>
   <div class="flows">
     <svg class="flow" viewBox="30 70 620 870" role="img" aria-label="Sign-in flow before: seven steps, two decisions and a possible drop-off" xmlns="http://www.w3.org/2000/svg">
 <defs><marker id="aha" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="currentColor"/></marker></defs><text class="tt" x="40" y="100">Before</text>
@@ -216,23 +227,56 @@
     <div class="panel"><img src="../../../assets/img/third-party-portal/signin-en.webp" width="1120" height="840" alt="Passwordless sign-in screen: the contract name, buttons to continue with Google or Outlook, and the option to get a sign-in link by email." loading="lazy"></div>
     <figcaption>Interface recreated for illustration.</figcaption>
   </figure>
+</section>
+
+<section>
+  <h2>Decisions</h2>
   <div class="prose">
-    <span class="label">Prototype</span>
-    <p>Walk through the passwordless flow: the email invitation, the three ways to sign in, the alert for a different method and arrival at the document.</p>
-    <p>This prototype recreates the redesigned flow. It is not the version we tested before launch. The document view appears as context and is not part of my design.</p>
+    <p><strong>Passwordless account.</strong> We considered giving direct access to the document through a link, with no account. It was ruled out for security, because some contracts were highly confidential and every user had to be identified and authenticated.</p>
+    <p><strong>Two access methods.</strong> The backend already supported SSO, but it only covered Google and Outlook, and counterparties could use any email provider. Adding the magic link required developing a secure token. I proposed it so no user would be left out. I defined the flow, development validated its feasibility and solved the implementation, and product approved it.</p>
+    <p><strong>One method per account.</strong> Each account stayed tied to the method it was created with, following the usual market pattern and prioritizing launch speed. It was a debt taken on purpose, which I would take up in the next iteration.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Prototype and edge cases</h2>
+  <div class="prose">
+    <p>The prototype walks through the happy path, from the email invitation to access to the document. The edge cases are shown separately.</p>
+    <ul>
+      <li><strong>A method different from the one used to sign up.</strong> The screen shows which method the user signed up with and takes them to that access.</li>
+      <li><strong>Expired link.</strong> It explains that the link expires after 15 minutes and works only once, and lets the user request a new one.</li>
+    </ul>
     <a class="btn" href="https://claude.ai/artifact/PmuRrmh9dVspBz3UqgQVZy#play-7c4b9d47beca" target="_blank" rel="noopener noreferrer">View prototype ↗</a>
   </div>
 </section>
 
 <section>
-  <h2>What I learned</h2>
+  <h2>Success metrics</h2>
   <div class="prose">
-    <p>The diagnosis left a distinction I now apply to every project: an occasional user has different needs from a daily user, beyond using the product less often. Friction a regular user overcomes once, an occasional user faces on every visit.</p>
-    <p>With the same reasoning, I would take the solution one step further today. In the final version, each user always had to sign in with the method they first registered with. Today I would identify them by email regardless of method, so they don't have to remember anything.</p>
-    <p>The prototype we tested before launch didn't ask users to create an account, so the sign-up friction never showed up in testing. Today I would test with the real sign-up.</p>
+    <p>I defined two metrics to evaluate the redesign, each tied to a goal.</p>
+    <ul>
+      <li><strong>First access through an invitation.</strong> Measures whether the barrier we detected at sign-up was removed.</li>
+      <li><strong>Counterparties who return to the portal.</strong> Measures whether the portal replaces email, which was the goal of the product.</li>
+    </ul>
+    <p>I left the team while the redesign was in development, so I don't know whether it launched or what its results were.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Learnings</h2>
+  <div class="prose">
+    <ul>
+      <li><strong>An occasional user has different needs.</strong> They are not a daily user who comes in less. The friction one overcomes once, the other faces on every visit.</li>
+      <li><strong>What's inherited gets designed too.</strong> We cut the CLM's features with the counterparty in mind, but carried the access over as is. Today I would review every inherited flow against the new type of user.</li>
+      <li><strong>Constraints are defined at the start.</strong> We didn't consider the external user's constraints before designing the access, and that explains much of the problem.</li>
+      <li><strong>Test with the real flow.</strong> The prototype we tested didn't ask users to create an account, so the sign-up friction didn't show up in testing.</li>
+      <li><strong>Next iteration.</strong> I would resolve the one-method-per-account debt. I would identify the user by email regardless of the method and evaluate a one-time code, which works even if the email is opened on another device.</li>
+    </ul>
   </div>
   <p class="small">Interfaces recreated for illustration. The original design is under NDA.</p>
 </section>
+
+<nav class="others" aria-label="Other cases"><span class="label">Other cases →</span><a href="../tecno-fast-rental/">Tecno Fast Rental</a><a href="../image-processor/">Image processor</a><a href="../visita-lco/">Visita LCO</a></nav>
 </main>
 
 <aside class="case-contact" id="contact" aria-label="Contact">

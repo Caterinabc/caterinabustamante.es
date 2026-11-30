@@ -41,19 +41,21 @@
     <h1 class="title">Portal de terceros</h1>
   </div>
   <div class="intro-cols">
-  <p class="lede">Un portal donde las contrapartes externas de nuestros clientes podían trabajar los contratos dentro de la plataforma en lugar de por correo electrónico. El squad diseñó el portal en conjunto. Tras el lanzamiento, la adopción fue baja. El diagnóstico señaló la contraseña como la principal barrera, así que propuse eliminarla y, dentro del squad, diseñé por mi cuenta el nuevo flujo de inicio de sesión.</p>
+  <p class="lede">Dentro de un proyecto de más de 6 meses, diseñamos con el squad un portal de terceros para un CLM. Permite a las contrapartes de nuestros clientes revisar, negociar y firmar contratos dentro de la plataforma. Tras el lanzamiento, los datos mostraron que la adopción se frenaba en el registro. Propuse eliminar la contraseña y diseñé el nuevo acceso con SSO y magic link.</p>
   <dl class="meta">
     <div><dt class="label">Año</dt><dd>2022</dd></div>
     <div><dt class="label">Rol</dt><dd>Product Designer</dd></div>
-    <div><dt class="label">Enfoque</dt><dd>Diseño de producto, flujos de usuario, pruebas de usabilidad</dd></div>
+    <div><dt class="label">Duración</dt><dd>Portal, más de 6 meses. Rediseño del acceso, 1 semana</dd></div>
+    <div><dt class="label">Equipo</dt><dd>Diseño, desarrollo back y front, QA y producto</dd></div>
+    <div class="wide"><dt class="label">Enfoque</dt><dd>Diseño de producto, product discovery, entrevistas con usuarios, flujos de usuario, UX de autenticación, pruebas de usabilidad</dd></div>
   </dl>
   </div>
   <figure class="tile"><img src="../../assets/img/third-party-portal/signin.webp" width="1120" height="840" alt="Pantalla de inicio de sesión sin contraseña: el nombre del contrato, botones para continuar con Google u Outlook y la opción de recibir un enlace de acceso por correo electrónico."></figure>
 </div>
 
 <section>
-  <h2>El problema</h2>
-  <div class="prose"><p>Las empresas gestionaban sus contratos dentro de la plataforma, salvo una parte: negociar y firmar con su propia contraparte, un cliente o un proveedor. Eso seguía ocurriendo por correo electrónico, sin historial ni trazabilidad. Las entrevistas con usuarios confirmaron el patrón.</p></div>
+  <h2>Contexto</h2>
+  <div class="prose"><p>Nuestros clientes gestionaban sus contratos en el CLM, salvo la etapa de negociación y firma con sus contrapartes, que seguía ocurriendo por correo, sin historial ni trazabilidad.</p></div>
   <div class="eco" role="img" aria-label="Antes, la contraparte se quedaba fuera de la plataforma y se comunicaba por correo electrónico. Después, la contraparte entra al portal de terceros dentro de la plataforma.">
     <div class="eco-row">
       <span class="label">Antes</span>
@@ -81,19 +83,27 @@
 </section>
 
 <section>
-  <h2>Dos usuarios</h2>
-  <div class="prose"><p>El portal tenía un usuario distinto al del producto principal. Un usuario ocasional no necesitaba las herramientas del CLM, pensadas para el uso diario.</p></div>
+  <h2>Objetivo</h2>
+  <div class="prose"><p>Llevar esos flujos a la plataforma con un portal de contrapartes. El objetivo tenía dos lados. Para nuestros clientes, centralizar y dar trazabilidad al proceso de firma. Para el negocio, que cada contraparte conociera el producto desde dentro como posible cliente futuro.</p></div>
+</section>
+
+<section>
+  <h2>Alcance del portal</h2>
+  <div class="prose">
+    <p>El CLM era una plataforma extensa, pensada para uso diario. El trabajo del squad fue definir qué funcionalidades eran esenciales para una contraparte y construir con ellas una versión acotada del producto.</p>
+    <p>Lo definimos con product discovery, entrevistas con usuarios y usability testing, y trabajábamos en Scrum con Jira. El discovery mostró que cliente y contraparte eran usuarios muy distintos.</p>
+  </div>
   <div class="scroll">
     <table class="cmp">
-      <thead><tr><th scope="col"></th><th scope="col">Usuario interno</th><th scope="col">Usuario externo</th></tr></thead>
+      <thead><tr><th scope="col"></th><th scope="col">Cliente</th><th scope="col">Contraparte</th></tr></thead>
       <tbody>
-        <tr><th scope="row">Frecuencia</th><td>Diaria</td><td>Ocasional</td></tr>
-        <tr><th scope="row">Objetivo</th><td>Gestionar el ciclo de vida completo del contrato</td><td>Revisar un documento concreto</td></tr>
-        <tr><th scope="row">Necesidades</th><td>El CLM completo</td><td>Solo lo que ese documento requiere</td></tr>
+        <tr><th scope="row">Producto</th><td>CLM</td><td>Portal de contrapartes</td></tr>
+        <tr><th scope="row">Frecuencia de uso</th><td>Diaria</td><td>Ocasional, cuando recibe un documento</td></tr>
+        <tr><th scope="row">Objetivo</th><td>Gestionar el ciclo completo del contrato</td><td>Revisar, negociar y firmar un documento</td></tr>
+        <tr><th scope="row">Perfil</th><td>Equipos legales y de operaciones</td><td>Cualquier proveedor o cliente que necesite una firma</td></tr>
       </tbody>
     </table>
   </div>
-  <div class="prose"><p><span class="label k">Decisión</span>En el squad partimos de los flujos del CLM y los recortamos a lo que el usuario externo necesitaba. El registro y el inicio de sesión, sin embargo, copiaban los del CLM. En ese momento, cambiarlos no pareció necesario. Ese es el flujo de acceso que rediseñé después.</p></div>
   <figure class="shot">
     <div class="panel"><img src="../../assets/img/third-party-portal/list.webp" width="1120" height="840" alt="Lista de documentos pendientes con la vista de un solo contrato encima." loading="lazy"></div>
     <figcaption>Interfaz recreada con fines ilustrativos.</figcaption>
@@ -104,32 +114,33 @@
   <h2>Proceso</h2>
   <ol class="steps">
     <li><span class="step-n">1</span><span>Entrevistas con usuarios</span></li>
-    <li><span class="step-n">2</span><span>Definición del alcance</span></li>
+    <li><span class="step-n">2</span><span>Product discovery y definición del alcance</span></li>
     <li><span class="step-n">3</span><span>Wireframes y prototipo</span></li>
     <li><span class="step-n">4</span><span>Pruebas de usabilidad</span></li>
     <li><span class="step-n">5</span><span>Lanzamiento</span></li>
-    <li class="turn"><span class="label">Baja adopción tras el lanzamiento</span></li>
+    <li class="turn"><span class="label">La adopción se frena en el registro</span></li>
     <li><span class="step-n">6</span><span>Diagnóstico con Mixpanel y Hotjar</span></li>
-    <li><span class="step-n">7</span><span>Rediseño del inicio de sesión: SSO y magic link</span></li>
+    <li><span class="step-n">7</span><span>Rediseño del acceso: SSO y magic link</span></li>
   </ol>
 </section>
 
 <section>
-  <h2>Diagnóstico</h2>
-  <div class="prose"><p>Pocos usuarios externos iniciaban sesión en el portal, y menos aún volvían. El equipo presentó en una reunión los datos de Mixpanel, que mostraban dónde abandonaba la gente. Revisé Hotjar para entender por qué.</p></div>
-  <div class="pairs">
-    <div><span class="label">Mixpanel</span><h3>Dónde</h3><p>El abandono se concentraba en el registro y el inicio de sesión.</p></div>
-    <div><span class="label">Hotjar</span><h3>Por qué</h3><p>Los usuarios pedían restablecer la contraseña o abandonaban el proceso.</p></div>
-  </div>
-  <div class="prose"><p>Para un usuario ocasional, la contraseña era la principal barrera de entrada.</p></div>
+  <h2>Problema</h2>
+  <div class="prose"><p>El registro y el inicio de sesión se heredaron del CLM. Tras el lanzamiento, pocas contrapartes entraban al portal y menos aún volvían.</p></div>
 </section>
 
 <section>
-  <h2>Sin contraseña</h2>
-  <div class="prose">
-    <p>Con esos datos, propuse eliminar la contraseña. Los usuarios inician sesión con un magic link, un enlace con token enviado a su correo, o con SSO, usando su cuenta de Google u Outlook.</p>
-    <p>Hay dos métodos porque el SSO no está disponible para todos los proveedores de correo. El magic link cubre esos casos.</p>
+  <h2>Diagnóstico</h2>
+  <div class="pairs">
+    <div><span class="label">Mixpanel</span><h3>Dónde</h3><p>El abandono se concentraba en el registro</p></div>
+    <div><span class="label">Hotjar · unas 10 grabaciones</span><h3>Por qué</h3><p>Los usuarios pedían restablecer la contraseña o abandonaban el proceso</p></div>
   </div>
+  <div class="prose"><p>Para un usuario que entra de forma ocasional, la contraseña era la principal barrera de entrada.</p></div>
+</section>
+
+<section>
+  <h2>Solución</h2>
+  <div class="prose"><p>Propuse eliminar la contraseña. Las contrapartes acceden con SSO, usando su cuenta de Google u Outlook, o con un magic link, un enlace de acceso enviado a su correo.</p></div>
   <div class="flows">
     <svg class="flow" viewBox="30 70 620 870" role="img" aria-label="Flujo de inicio de sesión antes: siete pasos, dos decisiones y un posible abandono" xmlns="http://www.w3.org/2000/svg">
 <defs><marker id="aha" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="currentColor"/></marker></defs><text class="tt" x="40" y="100">Antes</text>
@@ -216,23 +227,56 @@
     <div class="panel"><img src="../../assets/img/third-party-portal/signin.webp" width="1120" height="840" alt="Pantalla de inicio de sesión sin contraseña: el nombre del contrato, botones para continuar con Google u Outlook y la opción de recibir un enlace de acceso por correo electrónico." loading="lazy"></div>
     <figcaption>Interfaz recreada con fines ilustrativos.</figcaption>
   </figure>
+</section>
+
+<section>
+  <h2>Decisiones</h2>
   <div class="prose">
-    <span class="label">Prototipo</span>
-    <p>Recorre el flujo sin contraseña: la invitación por correo, las tres formas de iniciar sesión, el aviso por usar un método distinto y la llegada al documento.</p>
-    <p>Este prototipo recrea el flujo rediseñado. No es la versión que probamos antes del lanzamiento. La vista del documento aparece como contexto y no forma parte de mi diseño.</p>
+    <p><strong>Cuenta sin contraseña.</strong> Se evaluó dar acceso directo al documento con un enlace, sin cuenta. Se descartó por seguridad, porque algunos contratos eran altamente confidenciales y cada usuario debía estar identificado y autenticado.</p>
+    <p><strong>Dos métodos de acceso.</strong> El backend ya soportaba SSO, pero solo cubría Google y Outlook, y las contrapartes podían usar cualquier proveedor de correo. Sumar el magic link exigía desarrollar un token seguro. Lo propuse para no dejar fuera a ningún usuario. Definí el flujo, desarrollo validó su viabilidad y resolvió la implementación, y producto lo aprobó.</p>
+    <p><strong>Un método por cuenta.</strong> Cada cuenta quedó ligada al método con el que se creó, siguiendo el patrón habitual del mercado y priorizando la velocidad de lanzamiento. Fue una deuda asumida a propósito, que retomo en la siguiente iteración.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Prototipo y edge cases</h2>
+  <div class="prose">
+    <p>El prototipo recorre el happy path, desde la invitación por correo hasta el acceso al documento. Los edge cases se muestran aparte.</p>
+    <ul>
+      <li><strong>Método distinto al del registro.</strong> La pantalla indica con qué método se registró el usuario y lo lleva a ese acceso.</li>
+      <li><strong>Enlace vencido.</strong> Explica que el enlace vence a los 15 minutos y sirve una sola vez, y permite pedir uno nuevo.</li>
+    </ul>
     <a class="btn" href="https://claude.ai/artifact/TWqz9q9hD2QCUXhK52qZAi#page-dcb81aee8d83" target="_blank" rel="noopener noreferrer">Ver prototipo ↗</a>
   </div>
 </section>
 
 <section>
-  <h2>Lo que aprendí</h2>
+  <h2>Métricas de éxito</h2>
   <div class="prose">
-    <p>El diagnóstico me dejó una distinción que ahora aplico a todos los proyectos: un usuario ocasional tiene necesidades distintas a las de un usuario diario, más allá de usar el producto con menos frecuencia. La fricción que un usuario habitual supera una vez, un usuario ocasional la enfrenta en cada visita.</p>
-    <p>Con el mismo razonamiento, hoy llevaría la solución un paso más allá. En la versión final, cada usuario tenía que iniciar sesión siempre con el método con el que se registró por primera vez. Hoy lo identificaría por su correo sin importar el método, para que no tenga que recordar nada.</p>
-    <p>El prototipo que probamos antes del lanzamiento no pedía crear una cuenta, así que la fricción del registro nunca apareció en las pruebas. Hoy probaría con el registro real.</p>
+    <p>Definí dos métricas para evaluar el rediseño, cada una ligada a un objetivo.</p>
+    <ul>
+      <li><strong>Primer acceso por invitación.</strong> Mide si se eliminó la barrera que detectamos en el registro.</li>
+      <li><strong>Contrapartes que vuelven al portal.</strong> Mide si el portal reemplaza al correo, que era el objetivo del producto.</li>
+    </ul>
+    <p>Dejé el equipo mientras el rediseño estaba en desarrollo, así que no sé si llegó a lanzarse ni conozco sus resultados.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Aprendizajes</h2>
+  <div class="prose">
+    <ul>
+      <li><strong>Un usuario ocasional tiene otras necesidades.</strong> No es un usuario diario que entra menos. La fricción que uno supera una vez, el otro la enfrenta en cada visita.</li>
+      <li><strong>Lo heredado también se diseña.</strong> Recortamos las funcionalidades del CLM pensando en la contraparte, pero el acceso lo trasladamos tal cual. Hoy revisaría cada flujo heredado contra el nuevo tipo de usuario.</li>
+      <li><strong>Las restricciones se definen al inicio.</strong> No consideramos las restricciones del usuario externo antes de diseñar el acceso, y eso explica gran parte del problema.</li>
+      <li><strong>Probar con el flujo real.</strong> El prototipo que testeamos no pedía crear cuenta, así que la fricción del registro no apareció en las pruebas.</li>
+      <li><strong>Siguiente iteración.</strong> Resolvería la deuda de un método por cuenta. Identificaría al usuario por su correo sin importar el método y evaluaría un código de un solo uso, que funciona aunque el correo se abra en otro dispositivo.</li>
+    </ul>
   </div>
   <p class="small">Interfaces recreadas con fines ilustrativos. El diseño original está bajo NDA.</p>
 </section>
+
+<nav class="others" aria-label="Otros casos"><span class="label">Otros casos →</span><a href="../tecno-fast-rental/">Tecno Fast Rental</a><a href="../image-processor/">Procesador de imágenes</a><a href="../visita-lco/">Visita LCO</a></nav>
 </main>
 
 <aside class="case-contact" id="contact" aria-label="Contacto">

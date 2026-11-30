@@ -37,62 +37,59 @@
 <main class="wrap t-ochre">
 <div class="intro">
   <div class="intro-text">
-    <span class="label">Case study · AI and automation</span>
+    <span class="label">Case study · Design Ops</span>
     <h1 class="title">Image processor</h1>
   </div>
   <div class="intro-cols">
-  <p class="lede">While designing an <span class="nb">e-commerce</span> site from scratch for a traditional company going digital, I found a bottleneck in catalog preparation: about 1,000 product images had to meet the same specifications before going live. With AI, I built a tool that processes the whole batch in 4 minutes, adapts to any platform's specifications and generates an installed-surface image when only photos of loose pieces exist.</p>
+  <p class="lede">El Bodegón de la Cerámica sold only in a physical store and was taking its first step into the digital channel. Its catalog had about 1,000 product images. It wasn't a platform requirement. I defined guidelines for product photography because, uploaded as they arrived, the photos made the catalog messy and the site look cheap. Applying them by hand took about 15 hours. I automated the process with AI-assisted development, and the tool processes the whole batch in 4 minutes and generates installed-surface images from loose pieces.</p>
   <dl class="meta">
     <div><dt class="label">Year</dt><dd>2025</dd></div>
-    <div><dt class="label">Role</dt><dd>UX/UI Designer</dd></div>
-    <div><dt class="label">Focus</dt><dd>Design Ops, automation, <span class="nb">e-commerce</span> catalog</dd></div>
+    <div><dt class="label">Role</dt><dd>UX/UI Designer at Canal Cero</dd></div>
+    <div><dt class="label">Duration</dt><dd>2 hours of development</dd></div>
+    <div><dt class="label">Team</dt><dd>Solo project</dd></div>
+    <div><dt class="label">Platform</dt><dd>VTEX, Google Colab and Google Drive</dd></div>
+    <div class="wide"><dt class="label">Focus</dt><dd>Information architecture, UI design, Design Ops, workflow automation, AI-assisted development</dd></div>
   </dl>
   </div>
   <figure class="tile"><img src="../../../assets/img/image-processor/hero.webp" width="1469" height="812" alt="Google Drive output folder with processed tile images next to the Colab notebook that runs the script."></figure>
 </div>
 
 <section>
-  <h2>The bottleneck</h2>
-  <div class="prose"><p>Preparing each image meant repeating the same five actions. The task didn't need a different design decision per file, only the same rules applied consistently, so I treated it as a workflow problem.</p></div>
+  <h2>Context</h2>
+  <div class="prose">
+    <p>El Bodegón de la Cerámica is a well-known construction materials store, selling ceramics and wall and floor coverings, that until then sold only in a physical store.</p>
+    <p>As the only designer on the project at Canal Cero, I designed its e-commerce from scratch in Figma. I defined the catalog's information architecture and designed the complete purchase journey, from product search to shipping and checkout. I also created a boxes-per-m² calculator, so customers know how many boxes they need for a given surface.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Goal</h2>
+  <div class="prose"><p>Publish a catalog with consistent images, following the product photography guidelines and VTEX's specifications, in time for launch.</p></div>
+</section>
+
+<section>
+  <h2>Problem</h2>
+  <div class="prose"><p>Applying the guidelines meant repeating the same five actions on every image. No separate design decision was needed per file, just applying the same rules consistently.</p></div>
   <div class="cmpf" role="img" aria-label="Manual process: five actions repeated for each of the 1,000 images. With the script: define specifications, run and verify, once per batch.">
     <div><div class="cmpf-head"><span class="label">Manual</span><span class="label num">× 1,000</span></div><ol class="cmpf-list"><li><span class="step-n">1</span><span>Open</span></li><li><span class="step-n">2</span><span>Resize</span></li><li><span class="step-n">3</span><span>Center</span></li><li><span class="step-n">4</span><span>Export</span></li><li><span class="step-n">5</span><span>Check</span></li></ol></div>
     <div class="cmpf-script"><div class="cmpf-head"><span class="label">With the script</span><span class="label num">× 1 batch</span></div><ol class="cmpf-list"><li><span class="step-n">1</span><span>Define specifications</span></li><li><span class="step-n">2</span><span>Run</span></li><li><span class="step-n">3</span><span>Verify</span></li></ol></div>
   </div>
+  <div class="prose"><p>Also, many products arrived from the supplier only as photos of loose pieces. In ceramics, customers need to see what the covering looks like installed.</p></div>
 </section>
 
 <section>
-  <h2>Why a custom script</h2>
-  <div class="prose"><p>The script had to handle several tasks at once, and no single tool covered them.</p></div>
-  <ul class="reasons" aria-label="Reasons for a custom script">
-    <li class="reason"><h3>Surface images</h3><p>None of the tools I tried could assemble an installed-surface image from several pieces.</p></li>
-    <li class="reason"><h3>Completeness check</h3><p>None of them checked that every image had been processed.</p></li>
-    <li class="reason"><h3>Reusable setup</h3><p>Entering parameters in a script was simpler than reconfiguring a tool every time.</p></li>
+  <h2>Why a custom tool</h2>
+  <div class="prose"><p>I tried Photoshop and Lightroom first. No single tool covered all three needs at once.</p></div>
+  <ul class="reasons" aria-label="Why a custom tool">
+    <li class="reason"><h3>Installed-surface image</h3><p>None could assemble a surface from several pieces.</p></li>
+    <li class="reason"><h3>Completeness check</h3><p>None compared input and output.</p></li>
+    <li class="reason"><h3>Reusable setup</h3><p>Every batch forced me to reconfigure the tool.</p></li>
   </ul>
 </section>
 
 <section>
-  <h2>The rules</h2>
-  <div class="prose"><p>The script is configured with each <span class="nb">e-commerce</span> platform's specifications. You look up the platform's image requirements and enter them as parameters.</p></div>
-  <div class="scroll">
-    <table class="cmp">
-      <thead><tr><th scope="col">Parameter</th><th scope="col">In this project</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">Dimensions</th><td class="num">1500 × 1500 px</td></tr>
-        <tr><th scope="row">Aspect ratio</th><td class="num">1:1</td></tr>
-        <tr><th scope="row">Background</th><td>White</td></tr>
-        <tr><th scope="row">Format</th><td>JPG</td></tr>
-        <tr><th scope="row">Max file size</th><td class="num">300 KB</td></tr>
-        <tr><th scope="row">Min quality</th><td class="num">50 (JPG scale)</td></tr>
-        <tr><th scope="row">Folders</th><td>Input and output in Google Drive</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <div class="prose"><p><span class="label k">Decision</span>Each image is scaled without distortion and centered on a white square canvas. Every product keeps a consistent scale, and no color differences show against the site background.</p></div>
-</section>
-
-<section>
-  <h2>Built with AI</h2>
-  <div class="prose"><p>I developed the script with ChatGPT in about two hours of iteration. I defined the rules, tested the output on real samples and adjusted until the result matched. The script runs this sequence on each file, using the configured parameters.</p></div>
+  <h2>Solution</h2>
+  <div class="prose"><p>I developed the script with ChatGPT in about two hours of iteration. I defined the rules, tested it with real samples and adjusted until the result matched. I reviewed the generated code to catch errors.</p></div>
   <ol class="pipe" aria-label="Script flow: input folder, convert, resize, center, compress until it meets the max size, verify, output folder and report">
     <li class="pnode end"><span class="step-n" aria-hidden="true"></span><span class="label">Input</span><b>Drive folder</b><span>About 1,000 photos</span></li>
     <li class="pnode"><span class="step-n">1</span><b>Convert</b><span>To the defined format</span></li>
@@ -102,45 +99,41 @@
     <li class="pnode"><span class="step-n">5</span><b>Verify</b><span>Compares input and output</span></li>
     <li class="pnode out"><span class="step-n" aria-hidden="true"></span><span class="label">Output</span><b>Ready images</b><span>Plus a report of missing files</span></li>
   </ol>
+  <div class="prose"><p>Every file goes through the same sequence. It is converted to the defined format, resized without distortion, centered on a 1:1 white canvas and compressed until it is under 300 KB. At the end, the script compares the number and names of files between the input and output folders, and reports any missing product.</p></div>
 </section>
 
 <section>
-  <h2>Verification</h2>
+  <h2>Decisions</h2>
+  <div class="prose"><p><strong>Product image guidelines.</strong> The photos could be uploaded as they arrived from the supplier, but the catalog lost order and the site looked cheap. I defined how each product photo should look, and those rules became the tool's parameters.</p></div>
+  <div class="scroll">
+    <table class="cmp">
+      <thead><tr><th scope="col">Parameter</th><th scope="col">Value in this project</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Dimensions</th><td class="num">1500 × 1500 px</td></tr>
+        <tr><th scope="row">Aspect ratio</th><td class="num">1:1</td></tr>
+        <tr><th scope="row">Background</th><td>White</td></tr>
+        <tr><th scope="row">Format</th><td>JPG</td></tr>
+        <tr><th scope="row">Max file size</th><td class="num">300 KB</td></tr>
+        <tr><th scope="row">Minimum quality</th><td class="num">50 (JPG scale)</td></tr>
+      </tbody>
+    </table>
+  </div>
   <div class="prose">
-    <p>Each file name included the SKU and the product name. When it finishes, the script compares the number of images and the file names between the input and output folders, and reports any missing product.</p>
-    <p>I also reviewed a sample of the processed images, chosen by piece type (square, rectangular and irregular), to check the visual result. The sample had no errors.</p>
+    <p><strong>Scale without distortion.</strong> Each image is scaled keeping its proportion and centered on a white canvas. This way all products keep a consistent scale and there are no color differences with the site's background.</p>
+    <p><strong>Google Colab and Drive so anyone can use it.</strong> The tool requires installing nothing. You just create a folder in Drive with the images and paste its link into the script, so the rest of the agency could keep using it.</p>
+    <p><strong>Parameters per platform.</strong> The technical specifications came from VTEX's recommendations. Switching to WooCommerce's or Shopify's means changing the parameters, not the tool.</p>
+    <p><strong>Verify by piece type.</strong> Each file name included the SKU and the product name, which made the automatic check possible. I also reviewed a sample chosen by piece type (square, rectangular and irregular) to check the visual result. The sample had no errors.</p>
   </div>
-</section>
-
-<section>
-  <h2>Result</h2>
-  <div class="prose">
-    <p>I estimated the 15 hours of manual work from a sample of photos I processed by hand. The 4 minutes of run time are measured. Even including development time, the first run took a seventh of the manual process.</p>
-    <p>I ran the script several times and handed it off to the development team and the client. I don't have usage data after the handoff.</p>
-  </div>
-  <div class="bars" role="img" aria-label="Manual process: 15 hours, estimated. First run with the script: 2 hours of development plus 4 minutes of run time. Later runs: 4 minutes.">
-    <div class="bar"><div class="bar-top"><span class="label">Manual</span><span class="num">15 h</span></div><div class="track"><div class="seg manual" style="width:100%"></div></div></div>
-    <div class="bar"><div class="bar-top"><span class="label">Script, first run</span><span class="num">2 h 4 min</span></div><div class="track"><div class="seg dev" style="width:13.33%"></div><div class="seg run" style="width:.44%"></div></div></div>
-    <div class="bar"><div class="bar-top"><span class="label">Script, later runs</span><span class="num">4 min</span></div><div class="track"><div class="seg run" style="width:.44%"></div></div></div>
-    <div class="legend small"><span><i class="sw seg manual"></i>Manual work</span><span><i class="sw seg dev"></i>Development</span><span><i class="sw seg run"></i>Run</span></div>
-  </div>
-  <p class="small">Times for a batch of about 1,000 images. Bars to scale.</p>
 </section>
 
 <section>
   <h2>The installed-surface image</h2>
-  <div class="prose">
-    <p>In ceramics, customers need to see the product installed, but suppliers often sent only photos of loose pieces. I added a function that assembles an image of the full installed surface from those pieces.</p>
-    <p>The layout depends on the piece's proportions, as in a real installation:</p>
-  </div>
+  <div class="prose"><p>This was the hardest part. The script had to recognize the shape of each piece to lay it out as in a real installation.</p></div>
   <div class="pats">
     <figure><svg viewBox="0 0 240 240" class="pat" role="img" aria-label="Square pieces in a grid of 2 per row, no offset" xmlns="http://www.w3.org/2000/svg"><rect x="0.5" y="0.5" width="119" height="119"/><rect x="120.5" y="0.5" width="119" height="119"/><rect x="0.5" y="120.5" width="119" height="119"/><rect x="120.5" y="120.5" width="119" height="119"/></svg><figcaption><span class="label k">Square pieces</span>Grid of 2 per row, no offset.</figcaption></figure>
     <figure><svg viewBox="0 0 240 240" class="pat" role="img" aria-label="Rectangular pieces in rows of 3 offset by half a piece, cropped to 1:1" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="c"><rect width="240" height="240"/></clipPath></defs><g clip-path="url(#c)"><rect x="-79.5" y="0.5" width="79" height="19"/><rect x="0.5" y="0.5" width="79" height="19"/><rect x="80.5" y="0.5" width="79" height="19"/><rect x="160.5" y="0.5" width="79" height="19"/><rect x="-39.5" y="20.5" width="79" height="19"/><rect x="40.5" y="20.5" width="79" height="19"/><rect x="120.5" y="20.5" width="79" height="19"/><rect x="200.5" y="20.5" width="79" height="19"/><rect x="-79.5" y="40.5" width="79" height="19"/><rect x="0.5" y="40.5" width="79" height="19"/><rect x="80.5" y="40.5" width="79" height="19"/><rect x="160.5" y="40.5" width="79" height="19"/><rect x="-39.5" y="60.5" width="79" height="19"/><rect x="40.5" y="60.5" width="79" height="19"/><rect x="120.5" y="60.5" width="79" height="19"/><rect x="200.5" y="60.5" width="79" height="19"/><rect x="-79.5" y="80.5" width="79" height="19"/><rect x="0.5" y="80.5" width="79" height="19"/><rect x="80.5" y="80.5" width="79" height="19"/><rect x="160.5" y="80.5" width="79" height="19"/><rect x="-39.5" y="100.5" width="79" height="19"/><rect x="40.5" y="100.5" width="79" height="19"/><rect x="120.5" y="100.5" width="79" height="19"/><rect x="200.5" y="100.5" width="79" height="19"/><rect x="-79.5" y="120.5" width="79" height="19"/><rect x="0.5" y="120.5" width="79" height="19"/><rect x="80.5" y="120.5" width="79" height="19"/><rect x="160.5" y="120.5" width="79" height="19"/><rect x="-39.5" y="140.5" width="79" height="19"/><rect x="40.5" y="140.5" width="79" height="19"/><rect x="120.5" y="140.5" width="79" height="19"/><rect x="200.5" y="140.5" width="79" height="19"/><rect x="-79.5" y="160.5" width="79" height="19"/><rect x="0.5" y="160.5" width="79" height="19"/><rect x="80.5" y="160.5" width="79" height="19"/><rect x="160.5" y="160.5" width="79" height="19"/><rect x="-39.5" y="180.5" width="79" height="19"/><rect x="40.5" y="180.5" width="79" height="19"/><rect x="120.5" y="180.5" width="79" height="19"/><rect x="200.5" y="180.5" width="79" height="19"/><rect x="-79.5" y="200.5" width="79" height="19"/><rect x="0.5" y="200.5" width="79" height="19"/><rect x="80.5" y="200.5" width="79" height="19"/><rect x="160.5" y="200.5" width="79" height="19"/><rect x="-39.5" y="220.5" width="79" height="19"/><rect x="40.5" y="220.5" width="79" height="19"/><rect x="120.5" y="220.5" width="79" height="19"/><rect x="200.5" y="220.5" width="79" height="19"/></g><rect class="pat-border" x=".5" y=".5" width="239" height="239"/></svg><figcaption><span class="label k">Rectangular pieces</span>Rows of 3, offset by half a piece.</figcaption></figure>
   </div>
-  <div class="prose">
-    <p>The result is cropped to 1:1 so it uses the same format as the rest of the catalog. If the pieces don't fill the last row, the script repeats pieces from the same set to complete it.</p>
-    <p>The installed-surface image is a reference, and the client knew it.</p>
-  </div>
+  <div class="prose"><p>The result is cropped to 1:1 to keep the catalog's format. If the pieces aren't enough to complete the last row, the script repeats pieces from the same set. The image is a visual reference, and the client knew it.</p></div>
   <figure>
     <div class="pf">
       <div class="pf-head"><span class="label">01 · Input</span><span class="label">Supplier folder · 6 pieces</span></div>
@@ -158,9 +151,29 @@
 </section>
 
 <section>
-  <h2>What I learned</h2>
-  <div class="prose"><p>This project extended my design work into the production process. When a task requires the same decisions hundreds of times, I turn them into explicit rules and automate them. AI speeds up development, but defining the rules and validating the result remain design work.</p></div>
+  <h2>Result</h2>
+  <div class="prose"><p>Even counting development, the first run took one seventh of the manual process. The catalog was ready a week before launch. The e-commerce launched with that catalog. I handed the tool over to the agency team with a usage walkthrough, and the team valued it because it freed a bottleneck on deadlines that left no margin.</p></div>
+  <div class="bars" role="img" aria-label="Manual process: 15 hours, estimated. First run with the script: 2 hours of development plus 4 minutes of run time. Later runs: 4 minutes.">
+    <div class="bar"><div class="bar-top"><span class="label">Manual, estimated from a sample</span><span class="num">15 h</span></div><div class="track"><div class="seg manual" style="width:100%"></div></div></div>
+    <div class="bar"><div class="bar-top"><span class="label">Tool, first run including development</span><span class="num">2 h 4 min</span></div><div class="track"><div class="seg dev" style="width:13.33%"></div><div class="seg run" style="width:.44%"></div></div></div>
+    <div class="bar"><div class="bar-top"><span class="label">Tool, following runs</span><span class="num">4 min</span></div><div class="track"><div class="seg run" style="width:.44%"></div></div></div>
+    <div class="legend small"><span><i class="sw seg manual"></i>Manual work</span><span><i class="sw seg dev"></i>Development</span><span><i class="sw seg run"></i>Run</span></div>
+  </div>
+  <p class="small">Times for a batch of about 1,000 images. Bars to scale.</p>
 </section>
+
+<section>
+  <h2>Learnings</h2>
+  <div class="prose">
+    <ul>
+      <li><strong>The rules define the tool.</strong> Before opening ChatGPT I defined the guidelines and turned them into parameters. The script only executes design decisions that were already made.</li>
+      <li><strong>AI speeds up development.</strong> Defining the rules, choosing the installation patterns and validating the result are not delegated.</li>
+      <li><strong>An internal tool also has users.</strong> Choosing Colab and Drive with the person who would run it in mind was as important as making it work.</li>
+    </ul>
+  </div>
+</section>
+
+<nav class="others" aria-label="Other cases"><span class="label">Other cases →</span><a href="../third-party-portal/">Third-party portal</a><a href="../tecno-fast-rental/">Tecno Fast Rental</a><a href="../visita-lco/">Visita LCO</a></nav>
 </main>
 
 <aside class="case-contact" id="contact" aria-label="Contact">

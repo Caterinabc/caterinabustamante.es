@@ -166,37 +166,6 @@ figure{display:flex;flex-direction:column;gap:var(--s12);min-width:0}
 @media (max-width:480px){.stats{grid-template-columns:1fr}}
 
 /* Button */
-.btn{align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;padding:0 var(--s16);background:var(--ink);color:var(--bg);font-size:14px}
-.btn:focus-visible{outline-offset:2px}
-
-/* Next project band, closes every case */
-.next{background:var(--accent)}
-.next a{display:flex;flex-direction:column;align-items:flex-start;gap:var(--s24);padding-block:var(--s120)}
-.next .go{font-size:16px;display:inline-flex;gap:var(--s8)}
-.next .go span{transition:transform .25s ease}
-.next a:hover .go span,.next a:focus-visible .go span{transform:translateX(6px)}
-.next a:focus-visible{outline-offset:-8px}
-
-/* Case contact: generic invitation placed just before the next-project band, same on every case.
-   A full-width blush band (token) that sits flush against the orange band; smaller than it on purpose:
-   body-size copy, shorter padding. To add a case-specific line later, put
-   <p class="small case-contact-note">…</p> after .case-contact-lead; no other change is needed. */
-.case-contact{position:relative;overflow:hidden;background:var(--lavender)}
-/* Dot texture: strongest on the right edge, fading out to the left; sits behind the content */
-.case-contact::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(circle,var(--ink) 1.2px,transparent 1.7px);background-size:16px 16px;opacity:.35;-webkit-mask-image:linear-gradient(to left,#000,transparent 55%);mask-image:linear-gradient(to left,#000,transparent 55%)}
-.case-contact .wrap{position:relative}
-.case-contact-inner{display:flex;flex-direction:column;gap:var(--s24);padding-block:var(--s64)}
-.case-contact-lead{text-wrap:balance}
-.case-contact-actions{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s8) var(--s24)}
-.case-contact-actions a:not(.btn){display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-position:from-font}
-@media (max-width:768px){.case-contact-inner{padding-block:var(--s48)}.case-contact::before{opacity:.25}}
-
-/* Footer legal line */
-.legal{display:flex;justify-content:space-between;gap:var(--s16);flex-wrap:wrap;padding-top:var(--s16);border-top:1px solid var(--line-on-accent)}
-
-/* Home */
-.hero .title span{display:block}
-.hero .title{font-size:clamp(36px,7vw,88px)}
 .projects{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s24)}
 .project{display:flex;flex-direction:column;gap:var(--s24);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
 .project:hover,.project:focus-visible{transform:translateY(-8px)}

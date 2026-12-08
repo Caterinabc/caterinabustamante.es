@@ -41,7 +41,7 @@
     <h1>Visita LCO</h1>
   </div>
   <div class="intro-cols">
-  <p class="lede">A 360° virtual tour of Las Campanas Observatory to celebrate 50 years of first light. It recreates a night of observation and opens areas that are normally closed to the public. The project began with a contest opened by the observatory. Together with Daniela Bustamante, art director, we created the winning proposal. I did the design, the web development and the 360° photography. In two years it was used by 1,900 people from 52 countries, and 1 in 4 completed the tour.</p>
+  <p class="lede">A 360° virtual tour of Las Campanas Observatory, created to celebrate 50 years of its first light. It recreates a night of observation and gives access to areas normally closed to the public. It was the winning proposal of an observatory contest, developed together with Daniela Bustamante as art director, with the design, web development and 360° photography in my hands. In two years it was used by 1,900 people from 52 countries, and 1 in 4 completed the tour.</p>
   <dl class="meta">
     <div><dt class="label">Year</dt><dd>2021</dd></div>
     <div><dt class="label">Role</dt><dd>Lead web designer and developer</dd></div>
@@ -56,8 +56,8 @@
 <section>
   <h2>Context</h2>
   <div class="prose">
-    <p>In 2021 Las Campanas Observatory turned 50 years of first light, the first time one of its telescopes observed the sky. For that date the observatory opened a contest, and the proposal we created with Daniela Bustamante won.</p>
-    <p>I defined the scope and goals together with the project team. Daniela was in charge of art direction, content and photo editing. Claudia Casasola designed the soundscapes. On the observatory's side, Carol Rojas, head of communications, arranged the visits, supported us with the storytelling and handled internally whatever was needed to build the site. I took care of all the design and development, and took the photos and the 360° panoramas.</p>
+    <p>In 2021 Las Campanas Observatory turned 50 years of first light, the first time one of its telescopes observed the sky. For the commemoration it opened a contest, and the proposal we created with Daniela Bustamante won.</p>
+    <p>Daniela was in charge of art direction, content and photo editing, and Claudia Casasola designed the soundscapes. Carol Rojas, head of communications at the observatory, arranged the visits, supported the storytelling and coordinated internal management. I defined the scope and goals with the team, and took care of the design, the development and the 360° photography. The challenge was to bring the observatory to people who couldn't visit it.</p>
   </div>
 </section>
 
@@ -69,7 +69,7 @@
     <ul>
       <li><strong>Make the observatory known.</strong> Commemorate the 50 years and spread word of life at LCO, its work and its contributions to science. Measured in Google Analytics with users, sessions, average time and exit rate.</li>
       <li><strong>Offer an alternative to the in-person visit.</strong> Show what the in-person tour doesn't cover and give access to people with hearing or visual disabilities. Measured with traffic to exclusive content and a WCAG 2 A and AA checklist.</li>
-      <li><strong>Educate and raise awareness.</strong> Value Chile's skies for world astronomy, nature preservation and the work of women in science. Measured with an exit survey.</li>
+      <li><strong>Educate and raise awareness.</strong> Value Chile's skies for world astronomy, nature preservation and the work of women in science. Measured with an exit survey that evaluates how much of the content the visitor took in.</li>
     </ul>
   </div>
 </section>
@@ -80,7 +80,7 @@
 </section>
 
 <section>
-  <h2>Two audiences</h2>
+  <h2>Audiences</h2>
   <div class="prose"><p>The tour had to work at once for children and for adults with scientific knowledge. We defined the two extremes and designed the experience, interactions and content between them.</p></div>
   <div class="scroll">
     <table class="cmp">
@@ -110,7 +110,7 @@
 
 <section>
   <h2>The structure</h2>
-  <div class="prose"><p>The tour follows the order of a real night of observation, so it is navigated like a journey instead of a menu. It has eight scenes.</p></div>
+  <div class="prose"><p>The tour follows the order of a real night of observation, so it is experienced as a continuous journey, with no menu. It has eight scenes.</p></div>
   <div class="ia-legend" aria-hidden="true"><span><i class="sc"></i>Scene</span><span><i class="sub"></i>Sub-scene</span><span><i class="pop"></i>Pop-up</span><span><i class="vr"></i>VR tour</span></div>
   <ol class="ia" aria-label="Information architecture of the tour, in order">
     <li class="ia-stage"><span class="step-n">1</span><span class="n sc">Start</span></li>
@@ -243,11 +243,11 @@
 <section>
   <h2>What AI solves today</h2>
   <div class="prose">
-    <p>In 2021 I coded the whole site by hand. Today AI changes four parts of the development, and the design decisions are still mine.</p>
+    <p>In 2021 I coded the whole site by hand. Today AI changes four parts of the development:</p>
     <ul>
       <li><strong>Site structure.</strong> With Claude Code, the base of the eight scenes and the navigation between them is generated from the information architecture. My work becomes reviewing the code and correcting whatever doesn't match the design.</li>
       <li><strong>Interactions.</strong> The layers of each scene and the cursor tracking are tested in minutes. I describe each layer's movement, the AI writes a first version and I adjust the speed and smoothing in the browser.</li>
-      <li><strong>Accessibility.</strong> The WCAG checklist used to be reviewed by hand, point by point. With AI the code is audited against each rule, such as heading order, button and link attributes or sound controls. The alt texts for the panoramas start from a draft that I review.</li>
+      <li><strong>Accessibility.</strong> The WCAG checklist used to be reviewed by hand, point by point. With AI the code is audited against each rule, such as heading order, button and link attributes or sound controls.</li>
       <li><strong>Content in two languages.</strong> The AI generates the first draft of the English version, and the review focuses on tone and scientific terms.</li>
     </ul>
   </div>

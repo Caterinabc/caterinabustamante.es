@@ -41,7 +41,7 @@
     <h1 class="title">Image processor</h1>
   </div>
   <div class="intro-cols">
-  <p class="lede">El Bodegón de la Cerámica sold only in a physical store and was taking its first step into the digital channel. Its catalog had about 1,000 product images. It wasn't a platform requirement. I defined guidelines for product photography because, uploaded as they arrived, the photos made the catalog messy and the site look cheap. Applying them by hand took about 15 hours. I automated the process with AI-assisted development, and the tool processes the whole batch in 4 minutes and generates installed-surface images from loose pieces.</p>
+  <p class="lede">Automation tool for the catalog of El Bodegón de la Cerámica's first e-commerce, with about 1,000 product images. It includes product photography guidelines, defined to keep the catalog tidy and the brand image consistent, even though the platform didn't require them. With AI-assisted development, the manual process, estimated at 15 hours, was cut to 4 minutes per batch. The tool also generates installed-surface images from loose pieces.</p>
   <dl class="meta">
     <div><dt class="label">Year</dt><dd>2025</dd></div>
     <div><dt class="label">Role</dt><dd>UX/UI Designer at Canal Cero</dd></div>
@@ -56,8 +56,8 @@
 <section>
   <h2>Context</h2>
   <div class="prose">
-    <p>El Bodegón de la Cerámica is a well-known construction materials store, selling ceramics and wall and floor coverings, that until then sold only in a physical store.</p>
-    <p>As the only designer on the project at Canal Cero, I designed its e-commerce from scratch in Figma. I defined the catalog's information architecture and designed the complete purchase journey, from product search to shipping and checkout. I also created a boxes-per-m² calculator, so customers know how many boxes they need for a given surface.</p>
+    <p>El Bodegón de la Cerámica, a well-known ceramics and coverings store, sold only in a physical store. As the only designer on the project at Canal Cero, I designed its first e-commerce, from the catalog's information architecture to checkout, and included a boxes-per-m² calculator.</p>
+    <p>The catalog had about 1,000 images that arrived from the supplier in different formats and sizes, and had to be ready for launch on a tight schedule. Preparing it in time and with a consistent presentation required a tool of its own, the image processor.</p>
   </div>
 </section>
 
@@ -103,7 +103,7 @@
 
 <section>
   <h2>Decisions</h2>
-  <div class="prose"><p><strong>Product image guidelines.</strong> The photos could be uploaded as they arrived from the supplier, but the catalog lost order and the site looked cheap. I defined how each product photo should look, and those rules became the tool's parameters.</p></div>
+  <div class="prose"><p><strong>Product image guidelines.</strong> The photos could be uploaded as they arrived from the supplier, but the catalog lost order and the site projected a lower-quality image. I defined how each product photo should look, and those rules became the tool's parameters.</p></div>
   <div class="scroll">
     <table class="cmp">
       <thead><tr><th scope="col">Parameter</th><th scope="col">Value in this project</th></tr></thead>
@@ -119,7 +119,7 @@
   </div>
   <div class="prose">
     <p><strong>Scale without distortion.</strong> Each image is scaled keeping its proportion and centered on a white canvas. This way all products keep a consistent scale and there are no color differences with the site's background.</p>
-    <p><strong>Google Colab and Drive so anyone can use it.</strong> The tool requires installing nothing. You just create a folder in Drive with the images and paste its link into the script, so the rest of the agency could keep using it.</p>
+    <p><strong>Google Colab and Drive so anyone can use it.</strong> The tool requires installing nothing. You just create a folder in Drive with the images and paste its link into the script, which lets anyone at the agency use it.</p>
     <p><strong>Parameters per platform.</strong> The technical specifications came from VTEX's recommendations. Switching to WooCommerce's or Shopify's means changing the parameters, not the tool.</p>
     <p><strong>Verify by piece type.</strong> Each file name included the SKU and the product name, which made the automatic check possible. I also reviewed a sample chosen by piece type (square, rectangular and irregular) to check the visual result. The sample had no errors.</p>
   </div>
@@ -127,12 +127,12 @@
 
 <section>
   <h2>The installed-surface image</h2>
-  <div class="prose"><p>This was the hardest part. The script had to recognize the shape of each piece to lay it out as in a real installation.</p></div>
+  <div class="prose"><p>This was the most technically complex part. The script had to recognize the shape of each piece to lay it out as in a real installation.</p></div>
   <div class="pats">
     <figure><svg viewBox="0 0 240 240" class="pat" role="img" aria-label="Square pieces in a grid of 2 per row, no offset" xmlns="http://www.w3.org/2000/svg"><rect x="0.5" y="0.5" width="119" height="119"/><rect x="120.5" y="0.5" width="119" height="119"/><rect x="0.5" y="120.5" width="119" height="119"/><rect x="120.5" y="120.5" width="119" height="119"/></svg><figcaption><span class="label k">Square pieces</span>Grid of 2 per row, no offset.</figcaption></figure>
     <figure><svg viewBox="0 0 240 240" class="pat" role="img" aria-label="Rectangular pieces in rows of 3 offset by half a piece, cropped to 1:1" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="c"><rect width="240" height="240"/></clipPath></defs><g clip-path="url(#c)"><rect x="-79.5" y="0.5" width="79" height="19"/><rect x="0.5" y="0.5" width="79" height="19"/><rect x="80.5" y="0.5" width="79" height="19"/><rect x="160.5" y="0.5" width="79" height="19"/><rect x="-39.5" y="20.5" width="79" height="19"/><rect x="40.5" y="20.5" width="79" height="19"/><rect x="120.5" y="20.5" width="79" height="19"/><rect x="200.5" y="20.5" width="79" height="19"/><rect x="-79.5" y="40.5" width="79" height="19"/><rect x="0.5" y="40.5" width="79" height="19"/><rect x="80.5" y="40.5" width="79" height="19"/><rect x="160.5" y="40.5" width="79" height="19"/><rect x="-39.5" y="60.5" width="79" height="19"/><rect x="40.5" y="60.5" width="79" height="19"/><rect x="120.5" y="60.5" width="79" height="19"/><rect x="200.5" y="60.5" width="79" height="19"/><rect x="-79.5" y="80.5" width="79" height="19"/><rect x="0.5" y="80.5" width="79" height="19"/><rect x="80.5" y="80.5" width="79" height="19"/><rect x="160.5" y="80.5" width="79" height="19"/><rect x="-39.5" y="100.5" width="79" height="19"/><rect x="40.5" y="100.5" width="79" height="19"/><rect x="120.5" y="100.5" width="79" height="19"/><rect x="200.5" y="100.5" width="79" height="19"/><rect x="-79.5" y="120.5" width="79" height="19"/><rect x="0.5" y="120.5" width="79" height="19"/><rect x="80.5" y="120.5" width="79" height="19"/><rect x="160.5" y="120.5" width="79" height="19"/><rect x="-39.5" y="140.5" width="79" height="19"/><rect x="40.5" y="140.5" width="79" height="19"/><rect x="120.5" y="140.5" width="79" height="19"/><rect x="200.5" y="140.5" width="79" height="19"/><rect x="-79.5" y="160.5" width="79" height="19"/><rect x="0.5" y="160.5" width="79" height="19"/><rect x="80.5" y="160.5" width="79" height="19"/><rect x="160.5" y="160.5" width="79" height="19"/><rect x="-39.5" y="180.5" width="79" height="19"/><rect x="40.5" y="180.5" width="79" height="19"/><rect x="120.5" y="180.5" width="79" height="19"/><rect x="200.5" y="180.5" width="79" height="19"/><rect x="-79.5" y="200.5" width="79" height="19"/><rect x="0.5" y="200.5" width="79" height="19"/><rect x="80.5" y="200.5" width="79" height="19"/><rect x="160.5" y="200.5" width="79" height="19"/><rect x="-39.5" y="220.5" width="79" height="19"/><rect x="40.5" y="220.5" width="79" height="19"/><rect x="120.5" y="220.5" width="79" height="19"/><rect x="200.5" y="220.5" width="79" height="19"/></g><rect class="pat-border" x=".5" y=".5" width="239" height="239"/></svg><figcaption><span class="label k">Rectangular pieces</span>Rows of 3, offset by half a piece.</figcaption></figure>
   </div>
-  <div class="prose"><p>The result is cropped to 1:1 to keep the catalog's format. If the pieces aren't enough to complete the last row, the script repeats pieces from the same set. The image is a visual reference, and the client knew it.</p></div>
+  <div class="prose"><p>The result is cropped to 1:1 to keep the catalog's format. If the pieces aren't enough to complete the last row, the script repeats pieces from the same set.</p></div>
   <figure>
     <div class="pf">
       <div class="pf-head"><span class="label">01 · Input</span><span class="label">Supplier folder · 6 pieces</span></div>
@@ -151,7 +151,7 @@
 
 <section>
   <h2>Result</h2>
-  <div class="prose"><p>Even counting development, the first run took one seventh of the manual process. The catalog was ready a week before launch. The e-commerce launched with that catalog. I handed the tool over to the agency team with a usage walkthrough, and the team valued it because it freed a bottleneck on deadlines that left no margin.</p></div>
+  <div class="prose"><p>Even counting development, the first run took one seventh of the manual process. The catalog was ready a week before launch. The e-commerce launched with that catalog. I handed the tool over to the agency team with a usage walkthrough, and the team valued it because it removed a bottleneck in projects with tight deadlines.</p></div>
   <div class="bars" role="img" aria-label="Manual process: 15 hours, estimated. First run with the script: 2 hours of development plus 4 minutes of run time. Later runs: 4 minutes.">
     <div class="bar"><div class="bar-top"><span class="label">Manual, estimated from a sample</span><span class="num">15 h</span></div><div class="track"><div class="seg manual" style="width:100%"></div></div></div>
     <div class="bar"><div class="bar-top"><span class="label">Tool, first run including development</span><span class="num">2 h 4 min</span></div><div class="track"><div class="seg dev" style="width:13.33%"></div><div class="seg run" style="width:.44%"></div></div></div>
@@ -165,9 +165,9 @@
   <h2>Learnings</h2>
   <div class="prose">
     <ul>
-      <li><strong>The rules define the tool.</strong> Before opening ChatGPT I defined the guidelines and turned them into parameters. The script only executes design decisions that were already made.</li>
-      <li><strong>AI speeds up development.</strong> Defining the rules, choosing the installation patterns and validating the result are not delegated.</li>
-      <li><strong>An internal tool also has users.</strong> Choosing Colab and Drive with the person who would run it in mind was as important as making it work.</li>
+      <li><strong>Automate the repetitive.</strong> When a task demands the same decision hundreds of times, it's worth turning it into explicit rules and automating it.</li>
+      <li><strong>AI speeds up development.</strong> With ChatGPT, the script was ready in about two hours of iteration. It let me build in Python a tool I couldn't program by hand, and test it with real products the same day.</li>
+      <li><strong>A tool for internal users.</strong> Choosing Colab and Drive with the technical skill of whoever would run it in mind was as important as making it work.</li>
     </ul>
   </div>
 </section>

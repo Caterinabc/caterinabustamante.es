@@ -41,12 +41,12 @@
     <h1 class="title">Third-party portal</h1>
   </div>
   <div class="intro-cols">
-  <p class="lede">Within a project of more than 6 months, we designed a third-party portal for a CLM together with the squad. It lets our clients' counterparties review, negotiate and sign contracts inside the platform. After launch, the data showed that adoption stalled at sign-up. I proposed removing the password and designed the new access with SSO and magic link.</p>
+  <p class="lede">Redesign of the access to a third-party portal for a CLM, which lets clients' counterparties review, negotiate and sign contracts inside the platform. The portal was developed with the squad in a project of more than 6 months. After launch, the data showed that adoption stalled at sign-up. The redesign proposes removing the password and replacing it with SSO and magic link access.</p>
   <dl class="meta">
     <div><dt class="label">Year</dt><dd>2022</dd></div>
     <div><dt class="label">Role</dt><dd>Product Designer</dd></div>
     <div><dt class="label">Duration</dt><dd>More than 6 months</dd></div>
-    <div><dt class="label">Team</dt><dd>Design, back-end and front-end development, QA and product</dd></div>
+    <div><dt class="label">Team</dt><dd>Design, back-end and front-end development, QA, PM</dd></div>
     <div class="wide"><dt class="label">Focus</dt><dd>Product design, product discovery, user interviews, user flows, authentication UX, usability testing</dd></div>
   </dl>
   </div>
@@ -55,7 +55,7 @@
 
 <section>
   <h2>Context</h2>
-  <div class="prose"><p>Our clients managed their contracts in the CLM, except for the negotiation and signing stage with their counterparties, which still happened by email, with no history or traceability.</p></div>
+  <div class="prose"><p>Clients managed their contracts in the CLM, except for negotiation and signing with their counterparties, which kept happening by email, with no history or traceability. That stage of the contract cycle was the one missing from the platform.</p></div>
   <div class="eco" role="img" aria-label="Before, the counterparty stayed outside the platform and communicated by email. After, the counterparty enters the third-party portal inside the platform.">
     <div class="eco-row">
       <span class="label">Before</span>
@@ -234,7 +234,7 @@
   <div class="prose">
     <p><strong>Passwordless account.</strong> We considered giving direct access to the document through a link, with no account. It was ruled out for security, because some contracts were highly confidential and every user had to be identified and authenticated.</p>
     <p><strong>Two access methods.</strong> The backend already supported SSO, but it only covered Google and Outlook, and counterparties could use any email provider. Adding the magic link required developing a secure token. I proposed it so no user would be left out. I defined the flow, development validated its feasibility and solved the implementation, and product approved it.</p>
-    <p><strong>One method per account.</strong> Each account stayed tied to the method it was created with, following the usual market pattern and prioritizing launch speed. It was a debt taken on purpose, which I would take up in the next iteration.</p>
+    <p><strong>One method per account.</strong> Each account stayed tied to the method it was created with, following the usual pattern and prioritizing launch speed.</p>
   </div>
 </section>
 
@@ -258,7 +258,7 @@
       <li><strong>First access through an invitation.</strong> Measures whether the barrier we detected at sign-up was removed.</li>
       <li><strong>Counterparties who return to the portal.</strong> Measures whether the portal replaces email, which was the goal of the product.</li>
     </ul>
-    <p>I left the team while the redesign was in development, so I don't know whether it launched or what its results were.</p>
+    <p>The redesign was in development when I left the team, so I don't know about its launch or its results.</p>
   </div>
 </section>
 
@@ -266,11 +266,11 @@
   <h2>Learnings</h2>
   <div class="prose">
     <ul>
-      <li><strong>An occasional user has different needs.</strong> They are not a daily user who comes in less. The friction one overcomes once, the other faces on every visit.</li>
-      <li><strong>What's inherited gets designed too.</strong> We cut the CLM's features with the counterparty in mind, but carried the access over as is. Today I would review every inherited flow against the new type of user.</li>
-      <li><strong>Constraints are defined at the start.</strong> We didn't consider the external user's constraints before designing the access, and that explains much of the problem.</li>
-      <li><strong>Test with the real flow.</strong> The prototype we tested didn't ask users to create an account, so the sign-up friction didn't show up in testing.</li>
-      <li><strong>Next iteration.</strong> I would resolve the one-method-per-account debt. I would identify the user by email regardless of the method and evaluate a one-time code, which works even if the email is opened on another device.</li>
+      <li><strong>An occasional user has different needs.</strong> The counterparty only comes in when they receive a document, so they face the access friction on every visit. That usage pattern calls for an access different from the daily user's.</li>
+      <li><strong>What's inherited gets designed too.</strong> The CLM's features were cut with the counterparty in mind, but the access was carried over unchanged. Every inherited flow must be reviewed against the new type of user.</li>
+      <li><strong>Constraints are defined at the start.</strong> The external user's constraints weren't considered before designing the access, and that is where the sign-up barrier originated. Defining them at the start keeps the problem from appearing after launch.</li>
+      <li><strong>Test with the real flow.</strong> The prototype that was tested didn't include account creation, so the sign-up friction didn't show up in usability testing.</li>
+      <li><strong>Next iteration.</strong> Resolve the one-method-per-account debt, identifying the user by email regardless of the method, and evaluate a one-time code, which works even if the email is opened on another device.</li>
     </ul>
   </div>
   <p class="small">Interfaces recreated for illustration. The original design is under NDA.</p>

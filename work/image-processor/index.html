@@ -37,17 +37,17 @@
 <main class="wrap t-ochre">
 <div class="intro">
   <div class="intro-text">
-    <span class="label">Caso de estudio · Design Ops</span>
+    <span class="label">Caso de estudio · DesignOps</span>
     <h1 class="title">Procesador de imágenes</h1>
   </div>
   <div class="intro-cols">
-  <p class="lede">El Bodegón de la Cerámica vendía solo en tienda física y daba su primer paso al canal digital. Su catálogo tenía unas 1000 imágenes de producto. No era un requisito de la plataforma. Definí guidelines para la fotografía de producto porque, subidas tal como llegaban, las fotos desordenaban el catálogo y hacían que el sitio se viera barato. Aplicarlos a mano tomaba unas 15 horas. Automaticé el proceso con desarrollo asistido por IA, y la herramienta procesa todo el lote en 4 minutos y genera imágenes del revestimiento instalado a partir de piezas sueltas.</p>
+  <p class="lede">Herramienta de automatización para el catálogo del primer e-commerce de El Bodegón de la Cerámica, con unas 1000 imágenes de producto. Incluye guidelines de fotografía de producto, definidos para mantener un catálogo ordenado y una imagen de marca consistente, aunque la plataforma no los exigía. Con desarrollo asistido por IA, el proceso manual estimado en 15 horas se redujo a 4 minutos por lote. La herramienta también genera imágenes del revestimiento instalado a partir de piezas sueltas.</p>
   <dl class="meta">
     <div><dt class="label">Año</dt><dd>2025</dd></div>
     <div><dt class="label">Rol</dt><dd>UX/UI Designer en Canal Cero</dd></div>
     <div><dt class="label">Duración</dt><dd>2 horas</dd></div>
     <div><dt class="label">Equipo</dt><dd>Proyecto individual</dd></div>
-    <div class="wide"><dt class="label">Enfoque</dt><dd>Arquitectura de información, diseño UI, Design Ops, automatización de flujos de trabajo, desarrollo asistido por IA</dd></div>
+    <div class="wide"><dt class="label">Enfoque</dt><dd>Arquitectura de información, diseño UI, DesignOps, automatización de flujos de trabajo, desarrollo asistido por IA</dd></div>
   </dl>
   </div>
   <figure class="tile"><img src="../../assets/img/image-processor/hero.webp" width="1469" height="812" alt="Carpeta de salida en Google Drive con imágenes de baldosas procesadas junto al notebook de Colab que ejecuta el script."></figure>
@@ -56,8 +56,8 @@
 <section>
   <h2>Contexto</h2>
   <div class="prose">
-    <p>El Bodegón de la Cerámica es una tienda reconocida de materiales de construcción, como cerámica y revestimientos, que hasta entonces vendía solo en tienda física.</p>
-    <p>Como única diseñadora del proyecto en Canal Cero, diseñé su e-commerce desde cero en Figma. Definí la arquitectura de información del catálogo y diseñé el recorrido completo de compra, desde la búsqueda de productos hasta el shipping y el checkout. También creé una calculadora de cajas por m², para que el cliente sepa cuántas cajas necesita según la superficie.</p>
+    <p>El Bodegón de la Cerámica, tienda reconocida de cerámica y revestimientos, vendía solo en tienda física. Como única diseñadora del proyecto en Canal Cero, diseñé su primer e-commerce, desde la arquitectura de información del catálogo hasta el checkout, e incluí una calculadora de cajas por m².</p>
+    <p>El catálogo tenía unas 1000 imágenes que llegaban del proveedor en formatos y tamaños distintos, y debía estar listo para el lanzamiento con plazos ajustados. Prepararlo a tiempo y con una presentación consistente requería una herramienta propia, el procesador de imágenes.</p>
   </div>
 </section>
 
@@ -103,7 +103,7 @@
 
 <section>
   <h2>Decisiones</h2>
-  <div class="prose"><p><strong>Guidelines de imagen de producto.</strong> Las fotos podían subirse tal como llegaban del proveedor, pero el catálogo perdía orden y el sitio se veía barato. Definí cómo debía verse cada foto de producto, y esas reglas se convirtieron en los parámetros de la herramienta.</p></div>
+  <div class="prose"><p><strong>Guidelines de imagen de producto.</strong> Las fotos podían subirse tal como llegaban del proveedor, pero el catálogo perdía orden y el sitio proyectaba una imagen de menor calidad. Definí cómo debía verse cada foto de producto, y esas reglas se convirtieron en los parámetros de la herramienta.</p></div>
   <div class="scroll">
     <table class="cmp">
       <thead><tr><th scope="col">Parámetro</th><th scope="col">Valor en este proyecto</th></tr></thead>
@@ -119,7 +119,7 @@
   </div>
   <div class="prose">
     <p><strong>Escalar sin deformar.</strong> Cada imagen se escala manteniendo su proporción y se centra en un lienzo blanco. Así todos los productos conservan una escala coherente y no se notan diferencias de color con el fondo del sitio.</p>
-    <p><strong>Google Colab y Drive para que cualquiera pueda usarla.</strong> La herramienta no requiere instalar nada. Basta con crear una carpeta en Drive con las imágenes y pegar su enlace en el script, así el resto de la agencia podía seguir usándola.</p>
+    <p><strong>Google Colab y Drive para que cualquiera pueda usarla.</strong> La herramienta no requiere instalar nada. Basta con crear una carpeta en Drive con las imágenes y pegar su enlace en el script, lo que permite que cualquier persona de la agencia la use.</p>
     <p><strong>Parámetros por plataforma.</strong> Las especificaciones técnicas venían de las recomendaciones de VTEX. Cambiar a las de WooCommerce o Shopify es cambiar los parámetros, no la herramienta.</p>
     <p><strong>Verificar por tipo de pieza.</strong> Cada nombre de archivo incluía el SKU y el nombre del producto, lo que permitió el control automático. Además revisé una muestra elegida por tipo de pieza (cuadrada, rectangular e irregular) para comprobar el resultado visual. La muestra no tuvo errores.</p>
   </div>
@@ -127,12 +127,12 @@
 
 <section>
   <h2>La imagen del revestimiento instalado</h2>
-  <div class="prose"><p>Fue la parte más difícil. El script tenía que reconocer la forma de cada pieza para disponerla como en una instalación real.</p></div>
+  <div class="prose"><p>Fue la parte de mayor complejidad técnica. El script tenía que reconocer la forma de cada pieza para disponerla como en una instalación real.</p></div>
   <div class="pats">
     <figure><svg viewBox="0 0 240 240" class="pat" role="img" aria-label="Piezas cuadradas en una cuadrícula de 2 por fila, sin desfase" xmlns="http://www.w3.org/2000/svg"><rect x="0.5" y="0.5" width="119" height="119"/><rect x="120.5" y="0.5" width="119" height="119"/><rect x="0.5" y="120.5" width="119" height="119"/><rect x="120.5" y="120.5" width="119" height="119"/></svg><figcaption><span class="label k">Piezas cuadradas</span>Cuadrícula de 2 por fila, sin desfase.</figcaption></figure>
     <figure><svg viewBox="0 0 240 240" class="pat" role="img" aria-label="Piezas rectangulares en filas de 3 desfasadas media pieza, recortadas a 1:1" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="c"><rect width="240" height="240"/></clipPath></defs><g clip-path="url(#c)"><rect x="-79.5" y="0.5" width="79" height="19"/><rect x="0.5" y="0.5" width="79" height="19"/><rect x="80.5" y="0.5" width="79" height="19"/><rect x="160.5" y="0.5" width="79" height="19"/><rect x="-39.5" y="20.5" width="79" height="19"/><rect x="40.5" y="20.5" width="79" height="19"/><rect x="120.5" y="20.5" width="79" height="19"/><rect x="200.5" y="20.5" width="79" height="19"/><rect x="-79.5" y="40.5" width="79" height="19"/><rect x="0.5" y="40.5" width="79" height="19"/><rect x="80.5" y="40.5" width="79" height="19"/><rect x="160.5" y="40.5" width="79" height="19"/><rect x="-39.5" y="60.5" width="79" height="19"/><rect x="40.5" y="60.5" width="79" height="19"/><rect x="120.5" y="60.5" width="79" height="19"/><rect x="200.5" y="60.5" width="79" height="19"/><rect x="-79.5" y="80.5" width="79" height="19"/><rect x="0.5" y="80.5" width="79" height="19"/><rect x="80.5" y="80.5" width="79" height="19"/><rect x="160.5" y="80.5" width="79" height="19"/><rect x="-39.5" y="100.5" width="79" height="19"/><rect x="40.5" y="100.5" width="79" height="19"/><rect x="120.5" y="100.5" width="79" height="19"/><rect x="200.5" y="100.5" width="79" height="19"/><rect x="-79.5" y="120.5" width="79" height="19"/><rect x="0.5" y="120.5" width="79" height="19"/><rect x="80.5" y="120.5" width="79" height="19"/><rect x="160.5" y="120.5" width="79" height="19"/><rect x="-39.5" y="140.5" width="79" height="19"/><rect x="40.5" y="140.5" width="79" height="19"/><rect x="120.5" y="140.5" width="79" height="19"/><rect x="200.5" y="140.5" width="79" height="19"/><rect x="-79.5" y="160.5" width="79" height="19"/><rect x="0.5" y="160.5" width="79" height="19"/><rect x="80.5" y="160.5" width="79" height="19"/><rect x="160.5" y="160.5" width="79" height="19"/><rect x="-39.5" y="180.5" width="79" height="19"/><rect x="40.5" y="180.5" width="79" height="19"/><rect x="120.5" y="180.5" width="79" height="19"/><rect x="200.5" y="180.5" width="79" height="19"/><rect x="-79.5" y="200.5" width="79" height="19"/><rect x="0.5" y="200.5" width="79" height="19"/><rect x="80.5" y="200.5" width="79" height="19"/><rect x="160.5" y="200.5" width="79" height="19"/><rect x="-39.5" y="220.5" width="79" height="19"/><rect x="40.5" y="220.5" width="79" height="19"/><rect x="120.5" y="220.5" width="79" height="19"/><rect x="200.5" y="220.5" width="79" height="19"/></g><rect class="pat-border" x=".5" y=".5" width="239" height="239"/></svg><figcaption><span class="label k">Piezas rectangulares</span>Filas de 3, desfasadas media pieza.</figcaption></figure>
   </div>
-  <div class="prose"><p>El resultado se recorta a 1:1 para mantener el formato del catálogo. Si las piezas no alcanzan para completar la última fila, el script repite piezas del mismo conjunto. La imagen es una referencia visual, y el cliente lo sabía.</p></div>
+  <div class="prose"><p>El resultado se recorta a 1:1 para mantener el formato del catálogo. Si las piezas no alcanzan para completar la última fila, el script repite piezas del mismo conjunto.</p></div>
   <figure>
     <div class="pf">
       <div class="pf-head"><span class="label">01 · Entrada</span><span class="label">Carpeta del proveedor · 6 piezas</span></div>
@@ -151,7 +151,7 @@
 
 <section>
   <h2>Resultado</h2>
-  <div class="prose"><p>Incluso contando el desarrollo, la primera ejecución tomó una séptima parte del proceso manual. El catálogo estuvo listo una semana antes del lanzamiento. El e-commerce se lanzó con ese catálogo. Entregué la herramienta al equipo de la agencia con una explicación de uso, y el equipo la valoró porque liberaba un cuello de botella en plazos que no daban margen.</p></div>
+  <div class="prose"><p>Incluso contando el desarrollo, la primera ejecución tomó una séptima parte del proceso manual. El catálogo estuvo listo una semana antes del lanzamiento. El e-commerce se lanzó con ese catálogo. Entregué la herramienta al equipo de la agencia con una explicación de uso, y el equipo la valoró porque eliminaba un cuello de botella en proyectos con plazos ajustados.</p></div>
   <div class="bars" role="img" aria-label="Proceso manual: 15 horas, estimadas. Primera ejecución con el script: 2 horas de desarrollo más 4 minutos de ejecución. Ejecuciones posteriores: 4 minutos.">
     <div class="bar"><div class="bar-top"><span class="label">Manual, estimado a partir de una muestra</span><span class="num">15 h</span></div><div class="track"><div class="seg manual" style="width:100%"></div></div></div>
     <div class="bar"><div class="bar-top"><span class="label">Herramienta, primera ejecución con desarrollo</span><span class="num">2 h 4 min</span></div><div class="track"><div class="seg dev" style="width:13.33%"></div><div class="seg run" style="width:.44%"></div></div></div>
@@ -165,9 +165,9 @@
   <h2>Aprendizajes</h2>
   <div class="prose">
     <ul>
-      <li><strong>Las reglas definen la herramienta.</strong> Antes de abrir ChatGPT definí los guidelines y los convertí en parámetros. El script solo ejecuta decisiones de diseño que ya estaban tomadas.</li>
-      <li><strong>La IA acelera el desarrollo.</strong> Definir las reglas, elegir los patrones de instalación y validar el resultado no se delega.</li>
-      <li><strong>Una herramienta interna también tiene usuarios.</strong> Elegir Colab y Drive pensando en quién la iba a ejecutar fue tan importante como que funcionara.</li>
+      <li><strong>Automatizar lo repetitivo.</strong> Cuando una tarea exige la misma decisión cientos de veces, conviene convertirla en reglas explícitas y automatizarla.</li>
+      <li><strong>La IA acelera el desarrollo.</strong> Con ChatGPT, el script estuvo listo en unas dos horas de iteración. Me permitió construir en Python una herramienta que no podría programar a mano, y probarla con productos reales el mismo día.</li>
+      <li><strong>Una herramienta para usuarios internos.</strong> Elegir Colab y Drive pensando en la habilidad técnica de quién la iba a ejecutar fue tan importante como que funcionara.</li>
     </ul>
   </div>
 </section>

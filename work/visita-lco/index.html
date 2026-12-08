@@ -41,7 +41,7 @@
     <h1>Visita LCO</h1>
   </div>
   <div class="intro-cols">
-  <p class="lede">Recorrido virtual 360° por el Observatorio Las Campanas para celebrar los 50 años de primera luz. Recrea una noche de observación y abre áreas que normalmente están cerradas al público. El proyecto nació de un concurso del observatorio. Junto con Daniela Bustamante, directora de arte, creamos la propuesta ganadora. Yo hice el diseño, el desarrollo web y la fotografía 360°. En dos años lo usaron 1900 personas de 52 países, y 1 de cada 4 completó el recorrido.</p>
+  <p class="lede">Recorrido virtual 360° por el Observatorio Las Campanas, creado para celebrar los 50 años de su primera luz. Recrea una noche de observación y da acceso a áreas normalmente cerradas al público. Fue la propuesta ganadora de un concurso del observatorio, desarrollada junto a Daniela Bustamante como directora de arte, con el diseño, el desarrollo web y la fotografía 360° a mi cargo. En dos años lo usaron 1900 personas de 52 países, y 1 de cada 4 completó el recorrido.</p>
   <dl class="meta">
     <div><dt class="label">Año</dt><dd>2021</dd></div>
     <div><dt class="label">Rol</dt><dd>Líder de diseño y desarrollo web</dd></div>
@@ -56,8 +56,8 @@
 <section>
   <h2>Contexto</h2>
   <div class="prose">
-    <p>En 2021 el Observatorio Las Campanas cumplió 50 años de primera luz, la primera vez que uno de sus telescopios observó el cielo. Para esa fecha el observatorio abrió un concurso, y la propuesta que creamos con Daniela Bustamante resultó ganadora.</p>
-    <p>Definí el alcance y los objetivos junto con el equipo del proyecto. Daniela estuvo a cargo de la dirección de arte, el contenido y la edición de las fotos. Claudia Casasola diseñó los paisajes sonoros. Por parte del observatorio, Carol Rojas, encargada de comunicaciones, facilitó las visitas, nos apoyó con el storytelling y gestionó internamente lo necesario para llevar a cabo el sitio. Yo me encargué de todo el diseño y el desarrollo, y tomé las fotos y los panoramas 360°.</p>
+    <p>En 2021 el Observatorio Las Campanas cumplió 50 años de primera luz, la primera vez que uno de sus telescopios observó el cielo. Para la conmemoración abrió un concurso, y la propuesta que creamos con Daniela Bustamante resultó ganadora.</p>
+    <p>Daniela estuvo a cargo de la dirección de arte, el contenido y la edición de fotos, y Claudia Casasola diseñó los paisajes sonoros. Carol Rojas, encargada de comunicaciones del observatorio, facilitó las visitas, apoyó el storytelling y coordinó la gestión interna. Definí el alcance y los objetivos con el equipo, y me encargué del diseño, el desarrollo y la fotografía 360°. El desafío era llevar el observatorio a quienes no podían visitarlo.</p>
   </div>
 </section>
 
@@ -69,7 +69,7 @@
     <ul>
       <li><strong>Dar a conocer el observatorio.</strong> Conmemorar los 50 años y difundir la vida en LCO, su trabajo y sus aportes a la ciencia. Se mide en Google Analytics con usuarios, sesiones, tiempo promedio y tasa de salida.</li>
       <li><strong>Ofrecer una alternativa a la visita presencial.</strong> Mostrar lo que el recorrido presencial no cubre y dar acceso a personas con discapacidad auditiva o visual. Se mide con el tráfico al contenido exclusivo y con un checklist WCAG 2 A y AA.</li>
-      <li><strong>Educar y crear conciencia.</strong> Valorar los cielos de Chile para la astronomía mundial, la preservación de la naturaleza y el trabajo de las mujeres en ciencia. Se mide con una encuesta de salida.</li>
+      <li><strong>Educar y crear conciencia.</strong> Valorar los cielos de Chile para la astronomía mundial, la preservación de la naturaleza y el trabajo de las mujeres en ciencia. Se mide con una encuesta de salida que evalúa cuánto del contenido asimiló el visitante.</li>
     </ul>
   </div>
 </section>
@@ -80,7 +80,7 @@
 </section>
 
 <section>
-  <h2>Dos audiencias</h2>
+  <h2>Audiencias</h2>
   <div class="prose"><p>El recorrido tenía que funcionar a la vez para niños y para adultos con conocimiento científico. Definimos los dos extremos y diseñamos la experiencia, las interacciones y los contenidos entre ambos.</p></div>
   <div class="scroll">
     <table class="cmp">
@@ -110,7 +110,7 @@
 
 <section>
   <h2>La estructura</h2>
-  <div class="prose"><p>El recorrido sigue el orden de una noche de observación real, así que se navega como un viaje y no como un menú. Tiene ocho escenas.</p></div>
+  <div class="prose"><p>El recorrido sigue el orden de una noche de observación real, por lo que se recorre como un trayecto continuo, sin menú. Tiene ocho escenas.</p></div>
   <div class="ia-legend" aria-hidden="true"><span><i class="sc"></i>Escena</span><span><i class="sub"></i>Subescena</span><span><i class="pop"></i>Ventana emergente</span><span><i class="vr"></i>Recorrido VR</span></div>
   <ol class="ia" aria-label="Arquitectura de información del recorrido, en orden">
     <li class="ia-stage"><span class="step-n">1</span><span class="n sc">Inicio</span></li>
@@ -243,11 +243,11 @@
 <section>
   <h2>Lo que hoy resuelve la IA</h2>
   <div class="prose">
-    <p>En 2021 programé todo el sitio a mano. Hoy la IA cambia cuatro partes del desarrollo, y las decisiones de diseño siguen siendo mías.</p>
+    <p>En 2021 programé todo el sitio a mano. Hoy la IA cambia cuatro partes del desarrollo:</p>
     <ul>
       <li><strong>Estructura del sitio.</strong> Con Claude Code, la base de las ocho escenas y la navegación entre ellas se genera a partir de la arquitectura de información. Mi trabajo pasa a ser revisar el código y corregir lo que no coincide con el diseño.</li>
       <li><strong>Interacciones.</strong> Las capas de cada escena y el seguimiento del cursor se prueban en minutos. Describo el movimiento de cada capa, la IA escribe una primera versión y ajusto la velocidad y el suavizado en el navegador.</li>
-      <li><strong>Accesibilidad.</strong> El checklist WCAG se revisaba a mano, punto por punto. Con IA el código se audita contra cada regla, como el orden de los encabezados, los atributos de botones y enlaces o los controles de sonido. Los textos alternativos de los panoramas parten de un borrador que reviso.</li>
+      <li><strong>Accesibilidad.</strong> El checklist WCAG se revisaba a mano, punto por punto. Con IA el código se audita contra cada regla, como el orden de los encabezados, los atributos de botones y enlaces o los controles de sonido.</li>
       <li><strong>Contenido en dos idiomas.</strong> La IA genera el primer borrador de la versión en inglés, y la revisión se concentra en el tono y los términos científicos.</li>
     </ul>
   </div>

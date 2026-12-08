@@ -118,6 +118,9 @@ figure{display:flex;flex-direction:column;gap:var(--s12);min-width:0}
 .frame{background:var(--surface);padding:var(--s16)}
 .frame img{width:100%;border-radius:var(--radius-s)}
 .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s32);align-items:start}
+/* Image placeholder for pieces that are still missing */
+.ph{max-width:780px}
+.ph-box{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--s8);aspect-ratio:16/9;padding:var(--s16);border:1px dashed var(--ink);background:repeating-linear-gradient(135deg,transparent 0 12px,var(--line) 12px 13px);text-align:center;font-size:14px}
 .fig-head{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s12);flex-wrap:wrap}
 @media (max-width:768px){.grid2{grid-template-columns:1fr}}
 

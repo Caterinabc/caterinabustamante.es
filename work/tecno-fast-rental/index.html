@@ -41,12 +41,12 @@
     <h1 class="title">Tecno Fast Rental</h1>
   </div>
   <div class="intro-cols">
-  <p class="lede">Rediseñé el flujo de cotización de Tecno Fast Rental, una empresa que arrienda y vende espacios modulares a otras empresas. El sitio tenía 17 botones vinculados a la cotización, con la jerarquía invertida y repartidos entre tres formularios distintos. Unifiqué el flujo en un solo carrito y un solo formulario, que responde a la vez a marketing, que necesitaba volumen, y a ventas, que necesitaba calidad. El rediseño completo no se implementó. Dos partes sí llegaron al sitio: la eliminación de las pestañas laterales y el cross-selling entre módulos y mobiliario.</p>
+  <p class="lede">Rediseño del flujo de cotización de Tecno Fast Rental, empresa B2B de arriendo y venta de espacios modulares. El sitio tenía 17 botones vinculados a la cotización, con la jerarquía invertida y repartidos entre tres formularios. La propuesta unifica el flujo en un solo carrito y un solo formulario, que equilibra el volumen que necesitaba marketing con la calidad que necesitaba ventas. El rediseño completo no se implementó, pero la eliminación de las pestañas laterales y el cross-selling entre módulos y mobiliario sí llegaron al sitio.</p>
   <dl class="meta">
     <div><dt class="label">Año</dt><dd>2025</dd></div>
     <div><dt class="label">Rol</dt><dd>UX/UI Designer en Canal Cero</dd></div>
     <div><dt class="label">Duración</dt><dd>3 semanas</dd></div>
-    <div><dt class="label">Equipo</dt><dd>Diseño (yo), equipo de marketing y equipo comercial del cliente</dd></div>
+    <div><dt class="label">Equipo</dt><dd>Diseño, marketing y equipo comercial del cliente</dd></div>
     <div class="wide"><dt class="label">Enfoque</dt><dd>Auditoría UX, arquitectura de información, diseño UI, prototipado, CRO, gestión de stakeholders</dd></div>
   </dl>
   </div>
@@ -56,8 +56,8 @@
 <section>
   <h2>Contexto</h2>
   <div class="prose">
-    <p>Los clientes de Tecno Fast no compran con un clic. Piden una cotización y un ejecutivo comercial arma la propuesta, así que cada solicitud es la puerta de entrada del negocio.</p>
-    <p>Las solicitudes de cotización habían dejado de llegar con el volumen esperado. El equipo de marketing no alcanzaba su meta de leads y no tenía datos de analítica para saber por qué. Su respuesta había sido agregar botones y formularios de cotización por todo el sitio.</p>
+    <p>Tecno Fast Rental arrienda y vende espacios modulares a empresas. La venta no se cierra en el sitio. El cliente pide una cotización y un ejecutivo comercial prepara la propuesta, por lo que cada solicitud es el inicio del proceso comercial.</p>
+    <p>Marketing no alcanzaba su meta de solicitudes y no contaba con analítica para entender por qué. Su respuesta había sido sumar botones y formularios de cotización por todo el sitio. Al mismo tiempo, ventas recibía solicitudes sin la información necesaria para cotizar.</p>
   </div>
 </section>
 
@@ -269,13 +269,13 @@
       </li>
     </ol>
   </div>
-  <div class="prose"><p>Los tres formularios hacían la misma pregunta con campos distintos. El tercero llevaba a Tecno Fast Home, otra empresa del holding Tecno Fast, con un sitio propio, y sacaba a los clientes de arriendo hacia una oferta que no era la suya.</p></div>
+  <div class="prose"><p>Los tres formularios hacían la misma pregunta con campos distintos. El tercero llevaba a Tecno Fast Home, otra empresa del holding Tecno Fast, con un sitio propio, y derivaba a los clientes de arriendo hacia una oferta distinta.</p></div>
 </section>
 
 <section>
   <h2>Proceso</h2>
   <ol class="steps">
-    <li class="turn"><span class="label">Marketing no alcanza su meta de leads</span></li>
+    <li class="turn"><span class="label">Marketing no alcanza su meta de solicitudes</span></li>
     <li><span class="step-n">1</span><span>Recorrer el sitio como un cliente</span></li>
     <li><span class="step-n">2</span><span>Heatmap predictivo con Attention Insight</span></li>
     <li><span class="step-n">3</span><span>Cuestionario al equipo comercial</span></li>
@@ -294,6 +294,7 @@
     <div><span class="label">Attention Insight</span><h3>Adónde va la atención</h3><p>El botón Cotiza del encabezado recibe el 0,2 % de la atención y las tres pestañas laterales el 0,6 %. La atención se concentra en los botones Agregar.</p></div>
     <div><span class="label">Cuestionario</span><h3>Qué recibe ventas</h3><p>Las solicitudes llegaban sin información suficiente y había que llamar al cliente para completarlas. Las respuestas también describían dos tipos de cliente.</p></div>
   </div>
+  <figure class="ph" role="img" aria-label="Imagen pendiente: Heatmap del listado original"><div class="ph-box"><span class="label">Imagen pendiente</span><span>Heatmap del listado original</span></div></figure>
   <div class="prose"><p>El heatmap, generado con el plugin de Attention Insight en Figma, estima la atención con un modelo entrenado con datos de eye tracking. No mide comportamiento real, pero confirmó que la acción principal del sitio no destacaba.</p></div>
 </section>
 
@@ -406,7 +407,7 @@
   <div class="prose">
     <p><strong>Un solo flujo de cotización.</strong> Arreglar cada formulario por separado habría resuelto el síntoma, pero dejaba intacta la causa. Descarté dos formularios y unifiqué todo en el del carrito.</p>
     <p><strong>Volumen y calidad en el mismo formulario.</strong> Marketing medía cantidad de solicitudes y ventas necesitaba información para cotizar sin llamar de vuelta. Mantuve obligatorios solo los datos que ventas necesitaba para cotizar, y el detalle del proyecto quedó opcional porque los productos del carrito ya lo aportan.</p>
-    <p><strong>Un formulario para ambos perfiles.</strong> Si el cliente agregó productos, el resumen aparece junto al formulario. Si no, el carrito vacío lo invita a describir su proyecto o a volver al listado. Nadie queda obligado a pasar por el catálogo.</p>
+    <p><strong>Un formulario para ambos perfiles.</strong> Si el cliente agregó productos, el resumen aparece junto al formulario. Si no, el carrito vacío lo invita a describir su proyecto o a volver al listado. Ningún perfil está obligado a pasar por el catálogo.</p>
   </div>
   <div class="group">
   <div class="split">
@@ -457,7 +458,7 @@
   <h2>Implementación</h2>
   <div class="prose">
     <p>Presenté la propuesta con un prototipo navegable en Figma, que cubría PLP, PDP, el carrito en sus dos estados y el formulario. Desarrollo y ventas la aprobaron y marketing la presentó a la dirección. La decisión final quedó en manos de una persona de la alta dirección que no había participado en el proceso, y el rediseño completo no se implementó.</p>
-    <p>Dos partes de la propuesta sí llegaron al sitio. Eliminé yo misma las tres pestañas laterales que llevaban a otros formularios y el cross-selling entre módulos y mobiliario se implementó según mi diseño. El formulario dentro del hero del sitio actual fue un cambio posterior del cliente, hecho después de mi salida de la agencia.</p>
+    <p>Dos partes de la propuesta sí llegaron al sitio. Se eliminaron las tres pestañas laterales que llevaban a otros formularios y el cross-selling entre módulos y mobiliario. El formulario dentro del hero del sitio actual fue un cambio posterior del cliente, hecho después de mi salida de la agencia.</p>
   </div>
 </section>
 
@@ -476,10 +477,10 @@
   <h2>Aprendizajes</h2>
   <div class="prose">
     <ul>
-      <li><strong>Identificar a quien decide desde el inicio.</strong> La propuesta pasó por todos los equipos involucrados, pero no por quien tenía la última palabra. Hoy preguntaría en el kickoff quién aprueba el lanzamiento y lo sumaría a la revisión de la propuesta.</li>
+      <li><strong>Identificar a quien decide desde el inicio.</strong> La propuesta pasó por todos los equipos involucrados, pero no por la persona con la última palabra. Quien aprueba el lanzamiento debe estar identificado desde el kickoff y participar en la revisión de la propuesta.</li>
       <li><strong>Diagnóstico sin analítica.</strong> El recorrido, el heatmap predictivo y el cuestionario no reemplazan la analítica, pero bastaron para convertir una sospecha en un diagnóstico.</li>
-      <li><strong>Las métricas de cada equipo son requisitos de diseño.</strong> Partí por la meta de marketing y por lo que ventas necesitaba para cotizar. Esas dos métricas definieron qué campos eran obligatorios y cuáles opcionales.</li>
-      <li><strong>Siguiente iteración.</strong> Probaría el formulario con ambos perfiles antes del lanzamiento y mediría cuánto tarda ventas en cotizar.</li>
+      <li><strong>Volumen y calidad se resuelven juntos.</strong> Marketing necesitaba más solicitudes y ventas necesitaba solicitudes más completas. Un solo formulario bien diseñado respondió a las dos necesidades.</li>
+      <li><strong>Siguiente iteración.</strong> Probar el formulario con ambos perfiles antes del lanzamiento y medir cuánto tarda ventas en cotizar cada solicitud.</li>
     </ul>
   </div>
 </section>

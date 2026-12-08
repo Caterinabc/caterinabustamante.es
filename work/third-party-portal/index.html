@@ -41,12 +41,12 @@
     <h1 class="title">Portal de terceros</h1>
   </div>
   <div class="intro-cols">
-  <p class="lede">Dentro de un proyecto de más de 6 meses, diseñamos con el squad un portal de terceros para un CLM. Permite a las contrapartes de nuestros clientes revisar, negociar y firmar contratos dentro de la plataforma. Tras el lanzamiento, los datos mostraron que la adopción se frenaba en el registro. Propuse eliminar la contraseña y diseñé el nuevo acceso con SSO y magic link.</p>
+  <p class="lede">Rediseño del acceso a un portal de terceros para un CLM, que permite a las contrapartes de los clientes revisar, negociar y firmar contratos dentro de la plataforma. El portal se desarrolló con el squad en un proyecto de más de 6 meses. Tras el lanzamiento, los datos mostraron que la adopción se frenaba en el registro. El rediseño propone eliminar la contraseña y reemplazarla por un acceso con SSO y magic link.</p>
   <dl class="meta">
     <div><dt class="label">Año</dt><dd>2022</dd></div>
     <div><dt class="label">Rol</dt><dd>Product Designer</dd></div>
     <div><dt class="label">Duración</dt><dd>Más de 6 meses</dd></div>
-    <div><dt class="label">Equipo</dt><dd>Diseño, desarrollo back y front, QA y producto</dd></div>
+    <div><dt class="label">Equipo</dt><dd>Diseño, desarrollo back y front, QA, PM</dd></div>
     <div class="wide"><dt class="label">Enfoque</dt><dd>Diseño de producto, product discovery, entrevistas con usuarios, flujos de usuario, UX de autenticación, pruebas de usabilidad</dd></div>
   </dl>
   </div>
@@ -55,7 +55,7 @@
 
 <section>
   <h2>Contexto</h2>
-  <div class="prose"><p>Nuestros clientes gestionaban sus contratos en el CLM, salvo la etapa de negociación y firma con sus contrapartes, que seguía ocurriendo por correo, sin historial ni trazabilidad.</p></div>
+  <div class="prose"><p>Los clientes gestionaban sus contratos en el CLM, salvo la negociación y la firma con sus contrapartes, que seguían ocurriendo por correo, sin historial ni trazabilidad. Esa etapa del ciclo del contrato era la que faltaba integrar a la plataforma.</p></div>
   <div class="eco" role="img" aria-label="Antes, la contraparte se quedaba fuera de la plataforma y se comunicaba por correo electrónico. Después, la contraparte entra al portal de terceros dentro de la plataforma.">
     <div class="eco-row">
       <span class="label">Antes</span>
@@ -234,7 +234,7 @@
   <div class="prose">
     <p><strong>Cuenta sin contraseña.</strong> Se evaluó dar acceso directo al documento con un enlace, sin cuenta. Se descartó por seguridad, porque algunos contratos eran altamente confidenciales y cada usuario debía estar identificado y autenticado.</p>
     <p><strong>Dos métodos de acceso.</strong> El backend ya soportaba SSO, pero solo cubría Google y Outlook, y las contrapartes podían usar cualquier proveedor de correo. Sumar el magic link exigía desarrollar un token seguro. Lo propuse para no dejar fuera a ningún usuario. Definí el flujo, desarrollo validó su viabilidad y resolvió la implementación, y producto lo aprobó.</p>
-    <p><strong>Un método por cuenta.</strong> Cada cuenta quedó ligada al método con el que se creó, siguiendo el patrón habitual del mercado y priorizando la velocidad de lanzamiento. Fue una deuda asumida a propósito, que retomo en la siguiente iteración.</p>
+    <p><strong>Un método por cuenta.</strong> Cada cuenta quedó ligada al método con el que se creó, siguiendo el patrón habitual y priorizando la velocidad de lanzamiento.</p>
   </div>
 </section>
 
@@ -246,6 +246,7 @@
       <li><strong>Método distinto al del registro.</strong> La pantalla indica con qué método se registró el usuario y lo lleva a ese acceso.</li>
       <li><strong>Enlace vencido.</strong> Explica que el enlace vence a los 15 minutos y sirve una sola vez, y permite pedir uno nuevo.</li>
     </ul>
+    <figure class="ph" role="img" aria-label="Imagen pendiente: Pantallas de edge cases"><div class="ph-box"><span class="label">Imagen pendiente</span><span>Pantallas de edge cases</span></div></figure>
     <a class="btn" href="https://claude.ai/artifact/TWqz9q9hD2QCUXhK52qZAi#page-dcb81aee8d83" target="_blank" rel="noopener noreferrer">Ver prototipo ↗</a>
   </div>
 </section>
@@ -258,7 +259,7 @@
       <li><strong>Primer acceso por invitación.</strong> Mide si se eliminó la barrera que detectamos en el registro.</li>
       <li><strong>Contrapartes que vuelven al portal.</strong> Mide si el portal reemplaza al correo, que era el objetivo del producto.</li>
     </ul>
-    <p>Dejé el equipo mientras el rediseño estaba en desarrollo, así que no sé si llegó a lanzarse ni conozco sus resultados.</p>
+    <p>El rediseño estaba en desarrollo cuando dejé el equipo, por lo que no conozco su lanzamiento ni sus resultados.</p>
   </div>
 </section>
 
@@ -266,11 +267,11 @@
   <h2>Aprendizajes</h2>
   <div class="prose">
     <ul>
-      <li><strong>Un usuario ocasional tiene otras necesidades.</strong> No es un usuario diario que entra menos. La fricción que uno supera una vez, el otro la enfrenta en cada visita.</li>
-      <li><strong>Lo heredado también se diseña.</strong> Recortamos las funcionalidades del CLM pensando en la contraparte, pero el acceso lo trasladamos tal cual. Hoy revisaría cada flujo heredado contra el nuevo tipo de usuario.</li>
-      <li><strong>Las restricciones se definen al inicio.</strong> No consideramos las restricciones del usuario externo antes de diseñar el acceso, y eso explica gran parte del problema.</li>
-      <li><strong>Probar con el flujo real.</strong> El prototipo que testeamos no pedía crear cuenta, así que la fricción del registro no apareció en las pruebas.</li>
-      <li><strong>Siguiente iteración.</strong> Resolvería la deuda de un método por cuenta. Identificaría al usuario por su correo sin importar el método y evaluaría un código de un solo uso, que funciona aunque el correo se abra en otro dispositivo.</li>
+      <li><strong>Un usuario ocasional tiene otras necesidades.</strong> La contraparte entra solo cuando recibe un documento, por lo que enfrenta la fricción del acceso en cada visita. Ese patrón de uso exige un acceso distinto al del usuario diario.</li>
+      <li><strong>Lo heredado también se diseña.</strong> Las funcionalidades del CLM se recortaron pensando en la contraparte, pero el acceso se trasladó sin cambios. Cada flujo heredado debe revisarse contra el nuevo tipo de usuario.</li>
+      <li><strong>Las restricciones se definen al inicio.</strong> Las restricciones del usuario externo no se consideraron antes de diseñar el acceso, y ahí se originó la barrera del registro. Definirlas al inicio evita que el problema aparezca después del lanzamiento.</li>
+      <li><strong>Probar con el flujo real.</strong> El prototipo testeado no incluía la creación de cuenta, por lo que la fricción del registro no apareció en las pruebas de usabilidad.</li>
+      <li><strong>Siguiente iteración.</strong> Resolver la deuda de un método por cuenta, identificando al usuario por su correo sin importar el método, y evaluar un código de un solo uso, que funciona aunque el correo se abra en otro dispositivo.</li>
     </ul>
   </div>
   <p class="small">Interfaces recreadas con fines ilustrativos. El diseño original está bajo NDA.</p>
